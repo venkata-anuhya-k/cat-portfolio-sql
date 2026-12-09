@@ -1,0 +1,2009 @@
+loc_id,region,occupancy,construction,storeys,basement,year_built,tiv
+L00001,North Rhine-Westphalia,Residential,Reinforced concrete,2,Yes,1887.0,327000.0
+L00002,Bavaria,Residential,,5,No,,397000.0
+L00003,Bavaria,Residential,Masonry,3,No,1927.0,528000.0
+L00004,Baden-Wuerttemberg,Residential,Steel,2,No,1890.0,928000.0
+L00005,Rhineland-Palatinate,Residential,Steel,4,No,1928.0,361000.0
+L00006,North Rhine-Westphalia,Commercial,Timber,2,No,1895.0,902000.0
+L00007,North Rhine-Westphalia,Industrial,Masonry,4,Yes,2000.0,5636000.0
+L00008,Lower Saxony,Residential,Reinforced concrete,1,Yes,1957.0,665000.0
+L00009,North Rhine-Westphalia,Commercial,Masonry,5,No,1880.0,4117000.0
+L00010,Rhineland-Palatinate,Residential,Timber,4,No,2021.0,282000.0
+L00011,North Rhine-Westphalia,Industrial,,2,No,,805000.0
+L00012,Bavaria,Industrial,Reinforced concrete,10,No,2005.0,14024000.0
+L00013,Saxony,Residential,Masonry,4,Yes,2022.0,903000.0
+L00014,Bavaria,Commercial,Masonry,7,No,1896.0,867000.0
+L00015,Bavaria,Residential,Masonry,2,Yes,1966.0,154000.0
+L00016,Baden-Wuerttemberg,Commercial,Masonry,2,No,1975.0,1963000.0
+L00017,Bavaria,Residential,Masonry,1,No,1968.0,181000.0
+L00018,Hamburg,Residential,Reinforced concrete,4,No,1999.0,362000.0
+L00019,Hesse,Residential,Reinforced concrete,3,Yes,1897.0,333000.0
+L00020,North Rhine-Westphalia,Residential,Timber,2,No,1990.0,347000.0
+L00021,North Rhine-Westphalia,Residential,Timber,2,Yes,1961.0,193000.0
+L00022,Saxony,Residential,Masonry,4,Yes,1918.0,479000.0
+L00023,Lower Saxony,Commercial,Reinforced concrete,8,Yes,1955.0,1449000.0
+L00024,Bavaria,Residential,Masonry,5,Yes,2024.0,959000.0
+L00025,Saxony,,Reinforced concrete,5,Yes,1948.0,734000.0
+L00026,Baden-Wuerttemberg,Residential,Masonry,5,No,1919.0,205000.0
+L00027,Lower Saxony,Residential,Masonry,3,No,1912.0,437000.0
+L00028,North Rhine-Westphalia,Residential,Timber,4,Yes,2019.0,353000.0
+L00029,Saxony,Residential,Reinforced concrete,2,Yes,,553000.0
+L00030,Baden-Wuerttemberg,Residential,Masonry,1,Yes,1937.0,394000.0
+L00031,North Rhine-Westphalia,Residential,Reinforced concrete,4,Yes,1960.0,444000.0
+L00032,Saxony,Commercial,Masonry,2,No,1937.0,858000.0
+L00033,Saxony,Commercial,Reinforced concrete,5,Yes,1904.0,2527000.0
+L00034,Saxony,Residential,Reinforced concrete,2,Yes,1985.0,174000.0
+L00035,North Rhine-Westphalia,Residential,Masonry,4,No,1942.0,579000.0
+L00036,Saxony,Industrial,Masonry,3,No,1976.0,3096000.0
+L00037,Baden-Wuerttemberg,Residential,Masonry,5,No,1970.0,489000.0
+L00038,Baden-Wuerttemberg,Residential,Reinforced concrete,2,No,2008.0,365000.0
+L00039,Hesse,Industrial,Masonry,4,No,1929.0,3728000.0
+L00040,Baden-Wuerttemberg,Residential,Reinforced concrete,4,No,2014.0,267000.0
+L00041,Lower Saxony,Commercial,Reinforced concrete,6,No,1925.0,1144000.0
+L00042,Saxony,Residential,Masonry,3,No,1923.0,246000.0
+L00043,Saxony,Residential,Masonry,4,Yes,1921.0,332000.0
+L00044,Rhineland-Palatinate,Commercial,Masonry,6,No,1917.0,4252000.0
+L00045,Hesse,Residential,Reinforced concrete,2,No,2012.0,311000.0
+L00046,Bavaria,Residential,Reinforced concrete,4,No,2000.0,263000.0
+L00047,Hamburg,Residential,Reinforced concrete,1,Yes,1993.0,441000.0
+L00048,Bavaria,Residential,Reinforced concrete,5,No,1907.0,403000.0
+L00049,Saxony,Commercial,Timber,10,No,1934.0,3771000.0
+L00050,Rhineland-Palatinate,Residential,Timber,5,Yes,1923.0,400000.0
+L00051,Bavaria,Residential,Masonry,3,Yes,1915.0,421000.0
+L00052,North Rhine-Westphalia,Residential,Reinforced concrete,1,Yes,1996.0,330000.0
+L00053,Bavaria,Residential,,3,No,,167000.0
+L00054,Saxony,Residential,Masonry,5,No,2007.0,442000.0
+L00055,Saxony,Residential,Masonry,4,Yes,1948.0,-1000.0
+L00056,Hesse,Commercial,Masonry,10,No,1911.0,1760000.0
+L00057,North Rhine-Westphalia,Residential,Reinforced concrete,1,No,1930.0,430000.0
+L00058,Baden-Wuerttemberg,Residential,Masonry,2,Yes,1996.0,250000.0
+L00059,Baden-Wuerttemberg,Residential,Reinforced concrete,3,No,1894.0,272000.0
+L00060,Rhineland-Palatinate,Commercial,Steel,9,Yes,1960.0,1290000.0
+L00061,Hamburg,Residential,Reinforced concrete,1,Yes,1930.0,570000.0
+L00062,North Rhine-Westphalia,Residential,Masonry,2,No,1999.0,604000.0
+L00063,Hamburg,Residential,Timber,4,Yes,1997.0,849000.0
+L00064,Saxony,Residential,Reinforced concrete,2,Yes,1903.0,542000.0
+L00065,Bavaria,Industrial,,2,No,2018.0,5358000.0
+L00066,Bavaria,Industrial,Masonry,7,Yes,1895.0,4100000.0
+L00067,Bavaria,Residential,Steel,2,No,1945.0,930000.0
+L00068,Lower Saxony,Residential,Reinforced concrete,3,No,2001.0,736000.0
+L00069,Rhineland-Palatinate,Commercial,Masonry,6,No,1957.0,563000.0
+L00070,North Rhine-Westphalia,Residential,Masonry,2,No,1943.0,786000.0
+L00071,Hamburg,Residential,Masonry,4,No,1937.0,233000.0
+L00072,Bavaria,Residential,Masonry,1,No,1901.0,882000.0
+L00073,Bavaria,Commercial,Masonry,11,Yes,1941.0,1027000.0
+L00074,Baden-Wuerttemberg,Industrial,Masonry,7,No,1992.0,15429000.0
+L00075,Bavaria,Commercial,Timber,2,No,1885.0,488000.0
+L00076,Bavaria,Residential,Reinforced concrete,4,No,2009.0,197000.0
+L00077,North Rhine-Westphalia,Residential,Masonry,1,No,2021.0,465000.0
+L00078,Baden-Wuerttemberg,Industrial,Reinforced concrete,3,No,1991.0,2378000.0
+L00079,North Rhine-Westphalia,Residential,Steel,4,No,2001.0,353000.0
+L00080,Hesse,Residential,Masonry,2,Yes,1892.0,298000.0
+L00081,Rhineland-Palatinate,Residential,Masonry,1,Yes,2003.0,347000.0
+L00082,Rhineland-Palatinate,Commercial,Masonry,5,Yes,1961.0,1285000.0
+L00083,Baden-Wuerttemberg,Residential,Masonry,5,Yes,2012.0,252000.0
+L00084,Hesse,Residential,Masonry,1,Yes,1982.0,526000.0
+L00085,Lower Saxony,Residential,Reinforced concrete,5,Yes,1882.0,284000.0
+L00086,Saxony,Residential,Reinforced concrete,4,Yes,1897.0,698000.0
+L00087,Hesse,Residential,Reinforced concrete,1,Yes,1931.0,206000.0
+L00088,North Rhine-Westphalia,Residential,Reinforced concrete,2,No,2018.0,601000.0
+L00089,Saxony,Residential,Masonry,2,Yes,1954.0,290000.0
+L00090,North Rhine-Westphalia,Commercial,Reinforced concrete,8,Yes,1911.0,1133000.0
+L00091,Bavaria,Industrial,Steel,8,No,1915.0,3907000.0
+L00092,Bavaria,Residential,Reinforced concrete,2,No,1976.0,389000.0
+L00093,North Rhine-Westphalia,Industrial,Reinforced concrete,12,No,1954.0,2156000.0
+L00094,Rhineland-Palatinate,Commercial,Reinforced concrete,4,Yes,1931.0,1193000.0
+L00095,Saxony,Residential,Masonry,1,No,1955.0,270000.0
+L00096,North Rhine-Westphalia,Commercial,Steel,7,No,2019.0,2179000.0
+L00097,Saxony,Residential,Masonry,4,Yes,1987.0,141000.0
+L00098,North Rhine-Westphalia,Industrial,Masonry,10,No,1953.0,14840000.0
+L00099,North Rhine-Westphalia,Residential,Reinforced concrete,1,Yes,2011.0,210000.0
+L00100,Hesse,Residential,Masonry,4,No,1998.0,389000.0
+L00101,Lower Saxony,Commercial,Masonry,12,Yes,2005.0,700000.0
+L00102,Rhineland-Palatinate,Residential,Reinforced concrete,2,Yes,1883.0,246000.0
+L00103,Rhineland-Palatinate,Residential,Masonry,3,Yes,1982.0,256000.0
+L00104,North Rhine-Westphalia,Residential,Timber,2,Yes,1964.0,304000.0
+L00105,Baden-Wuerttemberg,Commercial,Masonry,4,Yes,1922.0,1127000.0
+L00106,Hesse,Residential,Reinforced concrete,1,Yes,1925.0,437000.0
+L00107,Bavaria,Residential,Reinforced concrete,1,No,1884.0,336000.0
+L00108,Bavaria,,Masonry,2,No,,1452000.0
+L00109,North Rhine-Westphalia,Residential,Timber,3,No,1936.0,445000.0
+L00110,Bavaria,Residential,Reinforced concrete,5,Yes,1936.0,244000.0
+L00111,Baden-Wuerttemberg,Commercial,Reinforced concrete,2,No,1921.0,1493000.0
+L00112,Lower Saxony,Residential,Reinforced concrete,2,Yes,,440000.0
+L00113,Lower Saxony,Commercial,Reinforced concrete,8,No,2014.0,2678000.0
+L00114,Lower Saxony,Residential,Masonry,3,Yes,1947.0,586000.0
+L00115,North Rhine-Westphalia,Residential,Timber,4,Yes,2016.0,350000.0
+L00116,Hamburg,Residential,Masonry,3,Yes,1948.0,471000.0
+L00117,Lower Saxony,Residential,Masonry,5,No,1958.0,450000.0
+L00118,Rhineland-Palatinate,Residential,Masonry,2,No,1988.0,427000.0
+L00119,Hesse,Residential,Masonry,3,No,1929.0,165000.0
+L00120,Bavaria,Residential,Steel,5,No,1991.0,256000.0
+L00121,Hesse,Commercial,Masonry,7,No,1928.0,461000.0
+L00122,North Rhine-Westphalia,Commercial,Masonry,10,No,1913.0,2360000.0
+L00123,Lower Saxony,Residential,,1,Yes,2002.0,303000.0
+L00124,North Rhine-Westphalia,Residential,Timber,4,Yes,2012.0,288000.0
+L00125,Baden-Wuerttemberg,Residential,Masonry,2,No,1897.0,281000.0
+L00126,North Rhine-Westphalia,Residential,Timber,3,Yes,2015.0,417000.0
+L00127,Baden-Wuerttemberg,Commercial,Masonry,4,No,1954.0,288000.0
+L00128,Hesse,Commercial,Reinforced concrete,1,Yes,1974.0,4790000.0
+L00129,Hesse,Residential,Masonry,4,Yes,1895.0,649000.0
+L00130,Baden-Wuerttemberg,Residential,Masonry,4,Yes,2024.0,235000.0
+L00131,North Rhine-Westphalia,Industrial,Steel,3,Yes,1895.0,990000.0
+L00132,North Rhine-Westphalia,Commercial,Steel,5,Yes,1908.0,1577000.0
+L00133,Baden-Wuerttemberg,Commercial,Reinforced concrete,12,Yes,1981.0,924000.0
+L00134,North Rhine-Westphalia,Commercial,Masonry,11,No,2019.0,2118000.0
+L00135,Bavaria,Residential,Timber,3,No,1894.0,608000.0
+L00136,Hamburg,Commercial,Masonry,11,No,1940.0,4438000.0
+L00137,Lower Saxony,Commercial,Reinforced concrete,4,No,2023.0,1590000.0
+L00138,Lower Saxony,Commercial,,7,No,1898.0,954000.0
+L00139,Bavaria,Residential,,2,No,1971.0,374000.0
+L00140,Baden-Wuerttemberg,Commercial,Masonry,12,Yes,1943.0,1575000.0
+L00141,Lower Saxony,Residential,Masonry,4,No,1897.0,367000.0
+L00142,Baden-Wuerttemberg,Residential,Masonry,5,No,1995.0,337000.0
+L00143,Hesse,Residential,Reinforced concrete,1,No,1978.0,665000.0
+L00144,Rhineland-Palatinate,Residential,Reinforced concrete,2,Yes,1965.0,382000.0
+L00145,Rhineland-Palatinate,Industrial,Timber,5,Yes,1928.0,18853000.0
+L00146,Bavaria,Residential,Timber,3,No,2022.0,322000.0
+L00147,Saxony,Residential,Masonry,5,No,1956.0,173000.0
+L00148,Baden-Wuerttemberg,Residential,Steel,5,No,1963.0,481000.0
+L00149,Bavaria,Residential,Timber,4,Yes,1928.0,288000.0
+L00150,North Rhine-Westphalia,Residential,Masonry,1,Yes,1981.0,712000.0
+L00151,Bavaria,Industrial,Reinforced concrete,5,No,1905.0,9192000.0
+L00152,Hesse,Residential,Masonry,2,Yes,1998.0,222000.0
+L00153,Bavaria,Residential,Masonry,5,No,2008.0,629000.0
+L00154,Hesse,Residential,Masonry,3,No,1978.0,525000.0
+L00155,Saxony,Commercial,Reinforced concrete,12,No,2024.0,830000.0
+L00156,Saxony,Residential,Masonry,5,No,1919.0,292000.0
+L00157,Lower Saxony,Commercial,Steel,12,Yes,2023.0,1055000.0
+L00158,Bavaria,Residential,Timber,2,Yes,1965.0,539000.0
+L00159,North Rhine-Westphalia,Residential,Masonry,1,No,1975.0,478000.0
+L00160,Lower Saxony,Commercial,Timber,11,No,2014.0,1598000.0
+L00161,Bavaria,Residential,Reinforced concrete,2,No,,381000.0
+L00162,Saxony,Residential,Masonry,1,Yes,1930.0,350000.0
+L00163,Hamburg,Residential,Reinforced concrete,2,Yes,1923.0,273000.0
+L00164,Hesse,Commercial,Masonry,7,No,1919.0,680000.0
+L00165,Baden-Wuerttemberg,Residential,Reinforced concrete,1,No,2007.0,451000.0
+L00166,North Rhine-Westphalia,Residential,Timber,4,Yes,1884.0,250000.0
+L00167,Hamburg,Industrial,Masonry,3,Yes,1929.0,3300000.0
+L00168,Bavaria,Residential,Masonry,4,No,1891.0,447000.0
+L00169,Saxony,Residential,Masonry,2,Yes,1995.0,360000.0
+L00170,Baden-Wuerttemberg,Residential,Masonry,4,Yes,1908.0,337000.0
+L00171,Lower Saxony,Residential,Masonry,1,Yes,1888.0,311000.0
+L00172,Bavaria,Residential,Reinforced concrete,4,Yes,1887.0,264000.0
+L00173,Bavaria,Residential,Masonry,5,Yes,1880.0,334000.0
+L00174,Saxony,Industrial,Reinforced concrete,1,Yes,1953.0,1563000.0
+L00175,North Rhine-Westphalia,Industrial,Masonry,1,Yes,1897.0,3124000.0
+L00176,Bavaria,Residential,Masonry,3,Yes,1977.0,533000.0
+L00177,North Rhine-Westphalia,Commercial,Reinforced concrete,3,Yes,1943.0,2633000.0
+L00178,North Rhine-Westphalia,Residential,Timber,5,No,1936.0,274000.0
+L00179,Hamburg,Commercial,,5,Yes,1899.0,1027000.0
+L00180,Bavaria,Residential,Masonry,2,Yes,1983.0,383000.0
+L00181,Baden-Wuerttemberg,Commercial,Reinforced concrete,7,No,1974.0,853000.0
+L00182,Saxony,Commercial,Masonry,10,Yes,1994.0,2280000.0
+L00183,Saxony,Commercial,,3,No,2008.0,1118000.0
+L00184,Bavaria,,Masonry,10,Yes,1902.0,2203000.0
+L00185,Lower Saxony,Residential,Masonry,4,No,1920.0,534000.0
+L00186,Hamburg,Residential,Reinforced concrete,2,No,1976.0,441000.0
+L00187,Baden-Wuerttemberg,,,10,Yes,,801000.0
+L00188,Saxony,Residential,Steel,2,No,1894.0,394000.0
+L00189,Bavaria,Commercial,Masonry,10,Yes,1961.0,2273000.0
+L00190,North Rhine-Westphalia,Residential,Reinforced concrete,1,No,1936.0,434000.0
+L00191,Rhineland-Palatinate,Residential,Reinforced concrete,2,Yes,1899.0,405000.0
+L00192,Hesse,,Steel,5,No,1992.0,722000.0
+L00193,Bavaria,Residential,Steel,3,Yes,1896.0,685000.0
+L00194,Hamburg,Residential,Masonry,5,No,1930.0,732000.0
+L00195,North Rhine-Westphalia,Residential,Masonry,5,No,1958.0,532000.0
+L00196,Bavaria,Residential,Timber,4,No,1928.0,364000.0
+L00197,Lower Saxony,Industrial,Masonry,2,No,1934.0,3233000.0
+L00198,Hesse,Residential,Reinforced concrete,5,Yes,1934.0,359000.0
+L00199,Saxony,Residential,Timber,2,No,2005.0,253000.0
+L00200,Bavaria,Residential,Timber,5,Yes,2015.0,298000.0
+L00201,Hesse,Commercial,Masonry,4,Yes,1901.0,662000.0
+L00202,North Rhine-Westphalia,Commercial,Reinforced concrete,1,Yes,1975.0,790000.0
+L00203,Baden-Wuerttemberg,Residential,Masonry,3,Yes,2002.0,415000.0
+L00204,Saxony,Commercial,Masonry,9,No,1976.0,1236000.0
+L00205,North Rhine-Westphalia,Commercial,Reinforced concrete,3,Yes,1986.0,969000.0
+L00206,Baden-Wuerttemberg,Commercial,Masonry,2,Yes,1650.0,2071000.0
+L00207,Bavaria,Residential,Reinforced concrete,1,No,1912.0,197000.0
+L00208,Bavaria,Residential,Masonry,5,Yes,1986.0,461000.0
+L00209,Hesse,Commercial,Masonry,8,Yes,2003.0,1982000.0
+L00210,Lower Saxony,Commercial,Timber,9,Yes,1981.0,6185000.0
+L00211,Saxony,Residential,Timber,4,No,1905.0,1192000.0
+L00212,Baden-Wuerttemberg,Residential,Masonry,2,Yes,1968.0,217000.0
+L00213,Lower Saxony,Residential,Reinforced concrete,2,Yes,1993.0,281000.0
+L00214,Lower Saxony,Residential,Masonry,4,No,1913.0,450000.0
+L00215,North Rhine-Westphalia,Residential,Masonry,3,No,1958.0,516000.0
+L00216,North Rhine-Westphalia,Residential,Masonry,4,No,2002.0,545000.0
+L00217,Bavaria,Residential,Reinforced concrete,5,Yes,1952.0,792000.0
+L00218,Saxony,Industrial,Reinforced concrete,7,Yes,1897.0,12146000.0
+L00219,Saxony,Residential,Masonry,5,No,1954.0,606000.0
+L00220,Bavaria,Residential,Masonry,2,No,1995.0,426000.0
+L00221,Bavaria,Residential,Masonry,2,Yes,,803000.0
+L00222,Bavaria,Residential,Masonry,3,Yes,1900.0,315000.0
+L00223,Saxony,Residential,Timber,4,Yes,1910.0,393000.0
+L00224,Baden-Wuerttemberg,Residential,Masonry,5,No,1947.0,348000.0
+L00225,North Rhine-Westphalia,Residential,Masonry,1,Yes,1892.0,311000.0
+L00226,Lower Saxony,Residential,Steel,2,No,1901.0,734000.0
+L00227,Bavaria,Residential,Steel,1,Yes,1927.0,507000.0
+L00228,Hesse,Industrial,Masonry,3,Yes,1990.0,4068000.0
+L00229,Bavaria,Residential,,3,Yes,1914.0,766000.0
+L00230,Bavaria,Commercial,Masonry,11,Yes,1974.0,700000.0
+L00231,Lower Saxony,Residential,Reinforced concrete,3,Yes,2000.0,585000.0
+L00232,Bavaria,Residential,Masonry,4,Yes,2011.0,670000.0
+L00233,Bavaria,Commercial,Masonry,9,No,1883.0,1301000.0
+L00234,Bavaria,Residential,Steel,2,No,1922.0,795000.0
+L00235,North Rhine-Westphalia,Residential,Masonry,1,Yes,1962.0,535000.0
+L00236,Saxony,Residential,Masonry,1,No,1963.0,184000.0
+L00237,Bavaria,Residential,Masonry,2,No,,735000.0
+L00238,Bavaria,Commercial,Masonry,11,Yes,1914.0,2330000.0
+L00239,Saxony,Residential,Masonry,3,No,1969.0,596000.0
+L00240,Baden-Wuerttemberg,Residential,Steel,1,No,1943.0,750000.0
+L00241,Baden-Wuerttemberg,Commercial,Steel,2,No,1936.0,1479000.0
+L00242,Rhineland-Palatinate,Industrial,Steel,9,No,1961.0,1442000.0
+L00243,Rhineland-Palatinate,Industrial,Masonry,5,No,1967.0,2185000.0
+L00244,Baden-Wuerttemberg,Residential,Steel,2,Yes,2019.0,599000.0
+L00245,Lower Saxony,Residential,Steel,5,Yes,1899.0,459000.0
+L00246,Bavaria,Residential,Masonry,2,No,,236000.0
+L00247,Baden-Wuerttemberg,Residential,Reinforced concrete,1,Yes,1989.0,882000.0
+L00248,Baden-Wuerttemberg,Residential,Reinforced concrete,2,No,1928.0,552000.0
+L00249,Rhineland-Palatinate,Residential,Masonry,1,Yes,1942.0,223000.0
+L00250,Bavaria,Residential,Reinforced concrete,1,No,1898.0,625000.0
+L00251,Baden-Wuerttemberg,Industrial,Reinforced concrete,10,Yes,1892.0,7346000.0
+L00252,Saxony,Residential,Masonry,4,Yes,1929.0,539000.0
+L00253,Rhineland-Palatinate,Residential,Reinforced concrete,4,No,1986.0,181000.0
+L00254,Hesse,Industrial,Masonry,11,No,1881.0,3837000.0
+L00255,Bavaria,Residential,Masonry,3,Yes,1999.0,493000.0
+L00256,Lower Saxony,Commercial,Masonry,5,Yes,1902.0,1389000.0
+L00257,Baden-Wuerttemberg,Residential,Masonry,4,Yes,1952.0,470000.0
+L00258,Saxony,Industrial,Masonry,1,No,2022.0,15437000.0
+L00259,North Rhine-Westphalia,Industrial,Masonry,8,Yes,2001.0,5286000.0
+L00260,Baden-Wuerttemberg,Residential,Masonry,4,Yes,1897.0,270000.0
+L00261,Hesse,Industrial,Masonry,6,Yes,1966.0,3064000.0
+L00262,Bavaria,Residential,Masonry,5,Yes,1883.0,453000.0
+L00263,Rhineland-Palatinate,Residential,Reinforced concrete,2,No,1953.0,545000.0
+L00264,North Rhine-Westphalia,Commercial,Timber,10,Yes,1949.0,1090000.0
+L00265,Hesse,Residential,Masonry,5,Yes,1937.0,256000.0
+L00266,Saxony,Residential,Masonry,4,Yes,2009.0,453000.0
+L00267,Baden-Wuerttemberg,Residential,Timber,5,No,2023.0,340000.0
+L00268,North Rhine-Westphalia,,Masonry,3,No,1944.0,175000.0
+L00269,Bavaria,Commercial,Reinforced concrete,7,Yes,2024.0,1114000.0
+L00270,North Rhine-Westphalia,Residential,Reinforced concrete,1,No,2009.0,328000.0
+L00271,Bavaria,Residential,Reinforced concrete,2,No,1881.0,359000.0
+L00272,Rhineland-Palatinate,Industrial,Steel,3,Yes,1956.0,5401000.0
+L00273,Bavaria,Industrial,Masonry,6,Yes,1880.0,6271000.0
+L00274,Hesse,Commercial,Masonry,1,Yes,,1141000.0
+L00275,Bavaria,Residential,Steel,5,Yes,1891.0,893000.0
+L00276,Bavaria,Residential,Reinforced concrete,5,Yes,1997.0,480000.0
+L00277,Hesse,Residential,Masonry,3,Yes,1985.0,647000.0
+L00278,Bavaria,Residential,Steel,3,Yes,1926.0,122000.0
+L00279,North Rhine-Westphalia,Residential,Timber,1,Yes,1906.0,426000.0
+L00280,Hamburg,Residential,Timber,3,No,1885.0,521000.0
+L00281,Rhineland-Palatinate,Commercial,Masonry,2,Yes,1921.0,2343000.0
+L00282,North Rhine-Westphalia,Residential,Masonry,3,No,1937.0,770000.0
+L00283,Bavaria,Residential,Timber,4,Yes,1894.0,260000.0
+L00284,Bavaria,Commercial,Masonry,7,Yes,1912.0,2226000.0
+L00285,Baden-Wuerttemberg,Commercial,Reinforced concrete,4,Yes,1937.0,2738000.0
+L00286,Hamburg,Commercial,Timber,12,Yes,1892.0,834000.0
+L00287,Hesse,Commercial,Reinforced concrete,4,Yes,1966.0,670000.0
+L00288,Rhineland-Palatinate,Industrial,Masonry,7,Yes,1910.0,1999000.0
+L00289,Baden-Wuerttemberg,Residential,Reinforced concrete,4,No,1968.0,591000.0
+L00290,Hamburg,Commercial,Steel,8,Yes,,780000.0
+L00291,Baden-Wuerttemberg,Residential,Masonry,3,No,1924.0,672000.0
+L00292,Baden-Wuerttemberg,Residential,Masonry,2,Yes,1918.0,273000.0
+L00293,Bavaria,Industrial,Reinforced concrete,2,Yes,1969.0,11049000.0
+L00294,Bavaria,Residential,Masonry,4,Yes,1959.0,162000.0
+L00295,North Rhine-Westphalia,Commercial,Masonry,4,Yes,1981.0,1148000.0
+L00296,Hesse,Residential,Masonry,1,Yes,1974.0,174000.0
+L00297,North Rhine-Westphalia,Residential,Timber,2,No,1896.0,766000.0
+L00298,Saxony,Residential,,5,Yes,2011.0,411000.0
+L00299,Bavaria,Residential,Timber,5,No,1923.0,288000.0
+L00300,North Rhine-Westphalia,Commercial,Masonry,1,Yes,1895.0,955000.0
+L00301,Baden-Wuerttemberg,Commercial,Masonry,3,Yes,2021.0,795000.0
+L00302,Rhineland-Palatinate,Residential,Timber,3,Yes,1916.0,177000.0
+L00303,Bavaria,Residential,Reinforced concrete,4,Yes,1970.0,579000.0
+L00304,Rhineland-Palatinate,Residential,Steel,3,No,1939.0,1011000.0
+L00305,North Rhine-Westphalia,Residential,,4,Yes,1887.0,182000.0
+L00306,Hesse,Residential,Masonry,2,Yes,2015.0,450000.0
+L00307,North Rhine-Westphalia,Residential,Reinforced concrete,1,No,1909.0,760000.0
+L00308,Saxony,Residential,Masonry,3,Yes,1919.0,355000.0
+L00309,Saxony,Residential,Masonry,4,No,1929.0,171000.0
+L00310,Saxony,Residential,Masonry,2,Yes,1949.0,426000.0
+L00311,North Rhine-Westphalia,Residential,Reinforced concrete,2,No,1900.0,602000.0
+L00312,North Rhine-Westphalia,Commercial,Reinforced concrete,11,No,1911.0,1023000.0
+L00313,North Rhine-Westphalia,Residential,Reinforced concrete,4,Yes,1884.0,136000.0
+L00314,North Rhine-Westphalia,Commercial,Masonry,12,No,2020.0,1350000.0
+L00315,Lower Saxony,Commercial,Steel,1,Yes,1963.0,1029000.0
+L00316,Baden-Wuerttemberg,Residential,Steel,4,No,1974.0,617000.0
+L00317,Hesse,Residential,Reinforced concrete,5,Yes,1996.0,292000.0
+L00318,North Rhine-Westphalia,Residential,Reinforced concrete,3,Yes,1952.0,355000.0
+L00319,Saxony,Residential,Masonry,1,No,1929.0,492000.0
+L00320,North Rhine-Westphalia,Residential,Reinforced concrete,5,Yes,1938.0,159000.0
+L00321,Saxony,Commercial,Reinforced concrete,5,Yes,1981.0,935000.0
+L00322,Baden-Wuerttemberg,Commercial,Masonry,10,Yes,2008.0,1014000.0
+L00323,Baden-Wuerttemberg,Residential,Masonry,2,No,1892.0,409000.0
+L00324,Bavaria,Commercial,Masonry,2,No,2024.0,1267000.0
+L00325,Lower Saxony,Residential,Masonry,1,Yes,1943.0,307000.0
+L00326,Baden-Wuerttemberg,Commercial,Reinforced concrete,9,No,1985.0,2055000.0
+L00327,North Rhine-Westphalia,Residential,Masonry,1,Yes,1998.0,401000.0
+L00328,North Rhine-Westphalia,Residential,Steel,3,No,1965.0,288000.0
+L00329,Baden-Wuerttemberg,Commercial,Masonry,7,No,1891.0,1618000.0
+L00330,Lower Saxony,Commercial,Masonry,1,No,2017.0,3118000.0
+L00331,Bavaria,Residential,Reinforced concrete,2,No,1957.0,517000.0
+L00332,North Rhine-Westphalia,Commercial,Reinforced concrete,3,Yes,2021.0,1310000.0
+L00333,Baden-Wuerttemberg,Residential,Timber,5,Yes,1893.0,366000.0
+L00334,Lower Saxony,Commercial,Timber,7,No,1897.0,1367000.0
+L00335,Bavaria,Commercial,Steel,8,Yes,1893.0,3990000.0
+L00336,Bavaria,,Reinforced concrete,4,No,2006.0,277000.0
+L00337,Rhineland-Palatinate,Commercial,Reinforced concrete,10,Yes,1884.0,1044000.0
+L00338,Lower Saxony,Residential,Masonry,5,Yes,1987.0,485000.0
+L00339,Bavaria,Industrial,Masonry,6,No,1948.0,3911000.0
+L00340,Hesse,Industrial,Masonry,6,Yes,1994.0,6726000.0
+L00341,Saxony,Industrial,Masonry,10,No,1925.0,2191000.0
+L00342,North Rhine-Westphalia,Industrial,Reinforced concrete,5,Yes,,3507000.0
+L00343,Saxony,Residential,Masonry,4,Yes,1914.0,257000.0
+L00344,Saxony,Residential,Reinforced concrete,2,No,2019.0,224000.0
+L00345,Hamburg,Commercial,Steel,12,Yes,1897.0,1176000.0
+L00346,North Rhine-Westphalia,Residential,Masonry,5,Yes,1973.0,343000.0
+L00347,Hesse,,Reinforced concrete,2,No,1930.0,354000.0
+L00348,Saxony,Residential,,5,No,1960.0,385000.0
+L00349,Bavaria,Residential,Masonry,5,No,1977.0,157000.0
+L00350,Baden-Wuerttemberg,Commercial,Masonry,3,Yes,1998.0,3543000.0
+L00351,Rhineland-Palatinate,Residential,Masonry,5,No,1980.0,359000.0
+L00352,Rhineland-Palatinate,Commercial,Masonry,10,Yes,1887.0,1804000.0
+L00353,Saxony,Residential,Masonry,5,No,1904.0,336000.0
+L00354,North Rhine-Westphalia,Residential,Reinforced concrete,1,Yes,1935.0,586000.0
+L00355,Saxony,Residential,Reinforced concrete,1,Yes,1956.0,367000.0
+L00356,Baden-Wuerttemberg,Commercial,Steel,7,No,1990.0,1216000.0
+L00357,Baden-Wuerttemberg,Residential,Timber,2,No,1921.0,730000.0
+L00358,Rhineland-Palatinate,Residential,Reinforced concrete,2,No,1886.0,811000.0
+L00359,Rhineland-Palatinate,Residential,Reinforced concrete,1,Yes,1918.0,503000.0
+L00360,Bavaria,Residential,Reinforced concrete,1,Yes,1920.0,550000.0
+L00361,Hesse,Commercial,Masonry,10,No,1889.0,2184000.0
+L00362,North Rhine-Westphalia,Residential,Reinforced concrete,2,Yes,1951.0,329000.0
+L00363,Bavaria,Commercial,Reinforced concrete,7,Yes,1936.0,543000.0
+L00364,Rhineland-Palatinate,Commercial,Steel,9,Yes,1992.0,951000.0
+L00365,Bavaria,Industrial,Masonry,11,No,1913.0,6934000.0
+L00366,Bavaria,Residential,Steel,1,Yes,1977.0,356000.0
+L00367,Lower Saxony,Commercial,Masonry,2,Yes,2006.0,1413000.0
+L00368,Bavaria,Residential,Masonry,3,No,1995.0,460000.0
+L00369,Rhineland-Palatinate,Industrial,Reinforced concrete,12,No,1920.0,3133000.0
+L00370,Baden-Wuerttemberg,Residential,Masonry,5,No,2022.0,339000.0
+L00371,Baden-Wuerttemberg,Residential,Reinforced concrete,4,No,1883.0,403000.0
+L00372,North Rhine-Westphalia,Residential,Masonry,1,No,1969.0,373000.0
+L00373,North Rhine-Westphalia,Commercial,Masonry,1,Yes,,793000.0
+L00374,Lower Saxony,Residential,Timber,1,Yes,1974.0,236000.0
+L00375,Hesse,Industrial,Timber,3,Yes,1891.0,8740000.0
+L00376,Hamburg,Residential,Masonry,4,Yes,1917.0,462000.0
+L00377,Baden-Wuerttemberg,Commercial,Masonry,8,Yes,1957.0,1078000.0
+L00378,Hesse,Residential,Reinforced concrete,1,No,2004.0,382000.0
+L00379,Baden-Wuerttemberg,Residential,Masonry,4,Yes,1935.0,665000.0
+L00380,North Rhine-Westphalia,Commercial,Reinforced concrete,5,Yes,1881.0,1198000.0
+L00381,Lower Saxony,Residential,Timber,5,No,1886.0,465000.0
+L00382,North Rhine-Westphalia,Residential,Timber,4,Yes,1977.0,241000.0
+L00383,North Rhine-Westphalia,Residential,Reinforced concrete,2,Yes,1880.0,761000.0
+L00384,Baden-Wuerttemberg,Residential,Reinforced concrete,1,No,1888.0,251000.0
+L00385,Saxony,Residential,Masonry,5,Yes,1917.0,400000.0
+L00386,Rhineland-Palatinate,Residential,Timber,4,Yes,1964.0,302000.0
+L00387,Bavaria,Residential,,2,No,1970.0,360000.0
+L00388,Baden-Wuerttemberg,Industrial,Masonry,4,Yes,1998.0,3994000.0
+L00389,Baden-Wuerttemberg,Residential,Reinforced concrete,2,No,1946.0,563000.0
+L00390,North Rhine-Westphalia,Residential,Masonry,3,No,2018.0,507000.0
+L00391,Baden-Wuerttemberg,Commercial,Timber,12,Yes,1933.0,1329000.0
+L00392,Baden-Wuerttemberg,Residential,Reinforced concrete,5,No,1926.0,801000.0
+L00393,Lower Saxony,Residential,Steel,4,No,1942.0,135000.0
+L00394,Baden-Wuerttemberg,Residential,Masonry,1,No,1988.0,200000.0
+L00395,Lower Saxony,Residential,Reinforced concrete,4,Yes,1987.0,383000.0
+L00396,Hesse,Commercial,Masonry,8,Yes,1887.0,992000.0
+L00397,Hesse,Residential,Masonry,3,Yes,1977.0,586000.0
+L00398,Baden-Wuerttemberg,Commercial,Reinforced concrete,10,No,2002.0,3416000.0
+L00399,Bavaria,Residential,Timber,1,Yes,1986.0,440000.0
+L00400,Bavaria,Residential,Masonry,1,Yes,2017.0,450000.0
+L00401,North Rhine-Westphalia,Residential,Reinforced concrete,1,Yes,1988.0,500000.0
+L00402,North Rhine-Westphalia,Residential,Steel,5,Yes,2008.0,542000.0
+L00403,Bavaria,Residential,Masonry,5,Yes,1895.0,258000.0
+L00404,North Rhine-Westphalia,Residential,Timber,3,No,1978.0,265000.0
+L00405,Lower Saxony,Residential,Reinforced concrete,5,Yes,1886.0,373000.0
+L00406,Rhineland-Palatinate,Commercial,Reinforced concrete,6,Yes,1955.0,523000.0
+L00407,Saxony,Residential,Masonry,1,Yes,1994.0,311000.0
+L00408,Bavaria,Commercial,,4,Yes,1922.0,1826000.0
+L00409,North Rhine-Westphalia,Residential,Steel,1,Yes,1938.0,194000.0
+L00410,Bavaria,Commercial,Masonry,12,Yes,1918.0,2673000.0
+L00411,North Rhine-Westphalia,Residential,Masonry,1,Yes,1941.0,1186000.0
+L00412,North Rhine-Westphalia,Commercial,Reinforced concrete,5,No,,2024000.0
+L00413,Baden-Wuerttemberg,Industrial,Reinforced concrete,1,No,1995.0,2058000.0
+L00414,Rhineland-Palatinate,Commercial,,9,No,1920.0,4782000.0
+L00415,Saxony,Residential,Timber,2,No,1964.0,245000.0
+L00416,Hamburg,,Reinforced concrete,3,No,1948.0,285000.0
+L00417,Hamburg,Commercial,Masonry,11,No,1882.0,1316000.0
+L00418,Bavaria,Residential,Masonry,4,Yes,1989.0,457000.0
+L00419,North Rhine-Westphalia,Residential,Reinforced concrete,3,Yes,1893.0,869000.0
+L00420,Rhineland-Palatinate,Residential,Masonry,5,No,1986.0,259000.0
+L00421,Saxony,Residential,Reinforced concrete,1,Yes,2002.0,457000.0
+L00422,Hamburg,Residential,Masonry,5,Yes,1996.0,1021000.0
+L00423,Bavaria,Residential,,3,Yes,1889.0,158000.0
+L00424,Lower Saxony,Commercial,Timber,12,No,1977.0,946000.0
+L00425,North Rhine-Westphalia,Residential,Masonry,3,Yes,2018.0,367000.0
+L00426,Lower Saxony,Residential,Reinforced concrete,3,Yes,1989.0,530000.0
+L00427,Rhineland-Palatinate,Residential,Reinforced concrete,3,No,1913.0,183000.0
+L00428,Lower Saxony,Residential,Reinforced concrete,2,Yes,1966.0,749000.0
+L00429,Baden-Wuerttemberg,Industrial,Masonry,4,Yes,1907.0,2270000.0
+L00430,Saxony,Commercial,Timber,12,No,1922.0,1376000.0
+L00431,Rhineland-Palatinate,Residential,Masonry,2,Yes,1884.0,439000.0
+L00432,Baden-Wuerttemberg,Residential,Masonry,1,Yes,,312000.0
+L00433,Bavaria,Residential,Masonry,4,Yes,1938.0,636000.0
+L00434,Baden-Wuerttemberg,Industrial,,7,Yes,2022.0,3123000.0
+L00435,Saxony,Residential,Reinforced concrete,1,No,1948.0,155000.0
+L00436,Baden-Wuerttemberg,Residential,Reinforced concrete,5,Yes,2004.0,280000.0
+L00437,Saxony,Commercial,Steel,8,No,1992.0,881000.0
+L00438,Hesse,Residential,Masonry,4,Yes,1922.0,271000.0
+L00439,Hesse,Residential,Masonry,5,No,1940.0,525000.0
+L00440,Bavaria,Residential,Masonry,1,Yes,1972.0,354000.0
+L00441,Hamburg,Commercial,Masonry,8,No,1996.0,1146000.0
+L00442,Baden-Wuerttemberg,Residential,Reinforced concrete,4,No,1913.0,445000.0
+L00443,North Rhine-Westphalia,Commercial,Reinforced concrete,4,No,,2483000.0
+L00444,Lower Saxony,Residential,Masonry,3,Yes,1928.0,460000.0
+L00445,Rhineland-Palatinate,Residential,Masonry,3,Yes,1964.0,334000.0
+L00446,North Rhine-Westphalia,Residential,Masonry,5,No,1961.0,270000.0
+L00447,Hamburg,Commercial,Reinforced concrete,9,Yes,2006.0,2031000.0
+L00448,Hamburg,Residential,Masonry,2,Yes,2024.0,461000.0
+L00449,Bavaria,Residential,Reinforced concrete,3,No,1921.0,470000.0
+L00450,Baden-Wuerttemberg,Residential,Masonry,2,Yes,2017.0,210000.0
+L00451,Bavaria,Industrial,Reinforced concrete,2,Yes,1931.0,6016000.0
+L00452,Lower Saxony,Residential,Reinforced concrete,1,Yes,1881.0,643000.0
+L00453,Bavaria,Residential,Masonry,2,Yes,1942.0,315000.0
+L00454,Hesse,Commercial,Reinforced concrete,12,No,2007.0,1154000.0
+L00455,North Rhine-Westphalia,Residential,Masonry,2,No,1991.0,271000.0
+L00456,Bavaria,Residential,Timber,1,No,2018.0,350000.0
+L00457,Baden-Wuerttemberg,Commercial,Masonry,5,Yes,1905.0,2129000.0
+L00458,Baden-Wuerttemberg,Commercial,,5,No,1997.0,5404000.0
+L00459,Rhineland-Palatinate,Residential,Masonry,2,Yes,1965.0,120000.0
+L00460,Bavaria,Residential,Masonry,2,Yes,1919.0,612000.0
+L00461,Bavaria,Commercial,Reinforced concrete,9,Yes,1977.0,4821000.0
+L00462,Lower Saxony,Residential,Masonry,3,No,1967.0,381000.0
+L00463,Bavaria,Industrial,Reinforced concrete,8,Yes,1920.0,4821000.0
+L00464,Hesse,Residential,Reinforced concrete,1,Yes,1970.0,221000.0
+L00465,Saxony,Residential,Masonry,4,No,1887.0,343000.0
+L00466,North Rhine-Westphalia,Residential,Masonry,3,No,1964.0,283000.0
+L00467,Baden-Wuerttemberg,Residential,Masonry,3,No,2012.0,421000.0
+L00468,North Rhine-Westphalia,Commercial,Masonry,2,No,1910.0,3445000.0
+L00469,Baden-Wuerttemberg,Residential,Masonry,4,Yes,1961.0,154000.0
+L00470,Baden-Wuerttemberg,Residential,Reinforced concrete,2,No,1929.0,508000.0
+L00471,Baden-Wuerttemberg,Residential,Masonry,1,No,1938.0,766000.0
+L00472,Hesse,Commercial,Reinforced concrete,6,Yes,1998.0,1189000.0
+L00473,Hamburg,Residential,Masonry,2,Yes,2002.0,796000.0
+L00474,Baden-Wuerttemberg,Commercial,Timber,4,Yes,1921.0,1695000.0
+L00475,Lower Saxony,Residential,Steel,4,Yes,1987.0,366000.0
+L00476,Lower Saxony,Commercial,Reinforced concrete,8,Yes,1908.0,1856000.0
+L00477,Rhineland-Palatinate,Commercial,Masonry,11,Yes,1970.0,2976000.0
+L00478,Baden-Wuerttemberg,Commercial,Reinforced concrete,5,Yes,1909.0,1259000.0
+L00479,North Rhine-Westphalia,Residential,Reinforced concrete,3,Yes,1908.0,200000.0
+L00480,North Rhine-Westphalia,Commercial,Masonry,9,Yes,1984.0,1746000.0
+L00481,Lower Saxony,Residential,Reinforced concrete,2,Yes,1980.0,434000.0
+L00482,Saxony,Residential,,5,Yes,2019.0,458000.0
+L00483,Bavaria,Residential,,4,Yes,2022.0,616000.0
+L00484,North Rhine-Westphalia,Residential,Masonry,4,No,1909.0,308000.0
+L00485,Rhineland-Palatinate,Residential,Masonry,2,No,1952.0,368000.0
+L00486,Hesse,Industrial,Masonry,10,No,1945.0,26747000.0
+L00487,Rhineland-Palatinate,Residential,Masonry,1,No,1888.0,435000.0
+L00488,Bavaria,Residential,Masonry,5,Yes,1922.0,390000.0
+L00489,Bavaria,Commercial,Masonry,1,No,2002.0,2381000.0
+L00490,Saxony,Residential,Masonry,3,No,1916.0,553000.0
+L00491,Bavaria,Residential,Steel,5,No,1888.0,141000.0
+L00492,Rhineland-Palatinate,Residential,Masonry,5,Yes,1881.0,451000.0
+L00493,Baden-Wuerttemberg,Commercial,Masonry,2,Yes,1927.0,713000.0
+L00494,Hesse,Commercial,Steel,6,Yes,2009.0,1082000.0
+L00495,Lower Saxony,Commercial,Masonry,12,Yes,1919.0,1981000.0
+L00496,Bavaria,Commercial,,10,No,1923.0,2422000.0
+L00497,Bavaria,Residential,Masonry,4,Yes,1948.0,557000.0
+L00498,Baden-Wuerttemberg,Residential,Steel,3,Yes,1983.0,373000.0
+L00499,Bavaria,Residential,Masonry,3,No,1907.0,482000.0
+L00500,Saxony,Residential,Reinforced concrete,3,No,2012.0,383000.0
+L00501,North Rhine-Westphalia,Commercial,Masonry,4,Yes,1999.0,2944000.0
+L00502,Baden-Wuerttemberg,Residential,Masonry,1,Yes,1945.0,581000.0
+L00503,North Rhine-Westphalia,Commercial,Masonry,6,No,1894.0,3317000.0
+L00504,Baden-Wuerttemberg,Residential,Masonry,5,Yes,1890.0,253000.0
+L00505,North Rhine-Westphalia,Residential,Reinforced concrete,4,Yes,1928.0,261000.0
+L00506,Saxony,Residential,Reinforced concrete,1,No,2017.0,182000.0
+L00507,Lower Saxony,Residential,Reinforced concrete,1,Yes,1973.0,296000.0
+L00508,Rhineland-Palatinate,Residential,Masonry,1,Yes,2011.0,398000.0
+L00509,Hesse,Residential,Masonry,2,No,2000.0,301000.0
+L00510,Saxony,Commercial,Reinforced concrete,5,Yes,1896.0,2291000.0
+L00511,Bavaria,Residential,,2,No,1992.0,311000.0
+L00512,North Rhine-Westphalia,Residential,Steel,5,Yes,1933.0,391000.0
+L00513,Baden-Wuerttemberg,Industrial,,6,No,1974.0,2008000.0
+L00514,Rhineland-Palatinate,Residential,Reinforced concrete,2,Yes,1999.0,367000.0
+L00515,Saxony,Residential,Masonry,2,Yes,1955.0,561000.0
+L00516,Bavaria,Industrial,Masonry,6,Yes,1902.0,2720000.0
+L00517,Saxony,Residential,Masonry,5,No,1982.0,500000.0
+L00518,North Rhine-Westphalia,Residential,Steel,4,Yes,1952.0,246000.0
+L00519,Baden-Wuerttemberg,Residential,Masonry,2,No,1923.0,535000.0
+L00520,Saxony,Residential,Reinforced concrete,5,No,1963.0,325000.0
+L00521,North Rhine-Westphalia,Commercial,Masonry,2,No,1919.0,2412000.0
+L00522,Bavaria,Industrial,Masonry,7,No,1925.0,5366000.0
+L00523,Bavaria,Industrial,Masonry,12,No,1973.0,3065000.0
+L00524,Bavaria,Residential,Reinforced concrete,4,Yes,2001.0,271000.0
+L00525,Bavaria,Residential,Steel,3,Yes,1928.0,528000.0
+L00526,Bavaria,Commercial,Masonry,10,Yes,1962.0,3670000.0
+L00527,Rhineland-Palatinate,Industrial,Reinforced concrete,4,No,2001.0,7903000.0
+L00528,Lower Saxony,Industrial,Masonry,12,No,2003.0,14475000.0
+L00529,North Rhine-Westphalia,Residential,Masonry,4,Yes,1990.0,347000.0
+L00530,North Rhine-Westphalia,Industrial,Masonry,9,No,1981.0,4462000.0
+L00531,North Rhine-Westphalia,Commercial,Masonry,11,No,2004.0,769000.0
+L00532,Bavaria,Commercial,Masonry,11,No,1940.0,1925000.0
+L00533,Bavaria,Residential,Reinforced concrete,4,Yes,1940.0,409000.0
+L00534,North Rhine-Westphalia,Industrial,,4,Yes,1902.0,1789000.0
+L00535,North Rhine-Westphalia,Commercial,Reinforced concrete,5,No,1902.0,2031000.0
+L00536,Bavaria,Residential,Reinforced concrete,5,No,1974.0,455000.0
+L00537,Hesse,Residential,Masonry,1,Yes,1924.0,374000.0
+L00538,Saxony,Residential,Timber,1,Yes,1932.0,579000.0
+L00539,Baden-Wuerttemberg,Commercial,Reinforced concrete,5,No,1945.0,8294000.0
+L00540,Saxony,Residential,Timber,1,Yes,1949.0,359000.0
+L00541,North Rhine-Westphalia,Residential,Reinforced concrete,2,Yes,1899.0,188000.0
+L00542,Bavaria,Commercial,Reinforced concrete,11,Yes,1898.0,741000.0
+L00543,Bavaria,Commercial,Reinforced concrete,6,Yes,1888.0,1297000.0
+L00544,North Rhine-Westphalia,Residential,Timber,3,No,1993.0,480000.0
+L00545,Baden-Wuerttemberg,Commercial,Reinforced concrete,2,Yes,1884.0,1688000.0
+L00546,North Rhine-Westphalia,Residential,Reinforced concrete,1,No,1999.0,586000.0
+L00547,Rhineland-Palatinate,Residential,,4,Yes,2001.0,264000.0
+L00548,North Rhine-Westphalia,Residential,Masonry,5,No,2021.0,135000.0
+L00549,Bavaria,Residential,Reinforced concrete,5,Yes,1923.0,352000.0
+L00550,North Rhine-Westphalia,Commercial,Masonry,10,No,1968.0,3454000.0
+L00551,Bavaria,Commercial,Reinforced concrete,7,Yes,1896.0,796000.0
+L00552,North Rhine-Westphalia,Residential,Reinforced concrete,4,No,1912.0,205000.0
+L00553,Bavaria,Residential,Masonry,5,No,1889.0,333000.0
+L00554,Baden-Wuerttemberg,Commercial,Masonry,9,Yes,2011.0,786000.0
+L00555,Hesse,Residential,Reinforced concrete,4,No,1918.0,574000.0
+L00556,Saxony,Commercial,Masonry,5,Yes,1881.0,740000.0
+L00557,Lower Saxony,Residential,Masonry,5,Yes,1940.0,479000.0
+L00558,Baden-Wuerttemberg,Residential,Steel,5,No,1940.0,213000.0
+L00559,Baden-Wuerttemberg,Residential,Reinforced concrete,2,Yes,2012.0,226000.0
+L00560,Baden-Wuerttemberg,Residential,Reinforced concrete,4,Yes,1935.0,246000.0
+L00561,North Rhine-Westphalia,Commercial,Reinforced concrete,9,Yes,1971.0,822000.0
+L00562,North Rhine-Westphalia,Residential,Masonry,1,No,1960.0,483000.0
+L00563,Hesse,Residential,,1,Yes,1981.0,339000.0
+L00564,Lower Saxony,Commercial,Reinforced concrete,6,Yes,1929.0,1786000.0
+L00565,Bavaria,,Masonry,2,Yes,1884.0,243000.0
+L00566,Baden-Wuerttemberg,Residential,Masonry,4,Yes,1945.0,361000.0
+L00567,Hamburg,Industrial,Masonry,10,No,1943.0,4375000.0
+L00568,Hesse,Commercial,Masonry,4,Yes,1977.0,895000.0
+L00569,Rhineland-Palatinate,Commercial,Reinforced concrete,12,Yes,1999.0,2505000.0
+L00570,Hesse,Industrial,,1,Yes,1958.0,3359000.0
+L00571,Baden-Wuerttemberg,Commercial,Timber,10,No,1932.0,840000.0
+L00572,Lower Saxony,Industrial,Reinforced concrete,10,No,1881.0,1933000.0
+L00573,North Rhine-Westphalia,Residential,,3,Yes,1950.0,246000.0
+L00574,Baden-Wuerttemberg,Residential,Masonry,4,No,1902.0,922000.0
+L00575,Bavaria,Residential,Reinforced concrete,5,No,1896.0,399000.0
+L00576,Bavaria,Residential,,1,Yes,1883.0,236000.0
+L00577,Hesse,Residential,Masonry,2,No,1994.0,394000.0
+L00578,Bavaria,Residential,Reinforced concrete,3,No,2018.0,400000.0
+L00579,North Rhine-Westphalia,Residential,Masonry,2,Yes,1952.0,477000.0
+L00580,North Rhine-Westphalia,Commercial,Reinforced concrete,9,Yes,1922.0,3451000.0
+L00581,Hamburg,Commercial,Reinforced concrete,3,No,1963.0,1558000.0
+L00582,Rhineland-Palatinate,Residential,Masonry,1,Yes,2005.0,193000.0
+L00583,Saxony,Residential,Reinforced concrete,2,Yes,2006.0,827000.0
+L00584,Baden-Wuerttemberg,Residential,Reinforced concrete,4,Yes,1958.0,473000.0
+L00585,North Rhine-Westphalia,Residential,Masonry,3,Yes,1916.0,784000.0
+L00586,Rhineland-Palatinate,Residential,Masonry,4,No,1961.0,659000.0
+L00587,Saxony,Residential,Masonry,1,Yes,1953.0,315000.0
+L00588,Saxony,Commercial,Steel,12,Yes,1907.0,1184000.0
+L00589,North Rhine-Westphalia,Residential,Masonry,4,No,1882.0,709000.0
+L00590,Baden-Wuerttemberg,Residential,Masonry,4,Yes,1892.0,356000.0
+L00591,North Rhine-Westphalia,Residential,Masonry,5,No,1997.0,291000.0
+L00592,Bavaria,Residential,Masonry,5,No,1954.0,659000.0
+L00593,Saxony,Industrial,Timber,8,Yes,1970.0,4470000.0
+L00594,Baden-Wuerttemberg,Residential,Masonry,4,Yes,1913.0,415000.0
+L00595,Rhineland-Palatinate,Residential,Reinforced concrete,3,No,1981.0,572000.0
+L00596,Hesse,Residential,Timber,2,No,2020.0,586000.0
+L00597,North Rhine-Westphalia,Commercial,Masonry,9,No,1949.0,1762000.0
+L00598,Saxony,Residential,Reinforced concrete,4,No,1988.0,337000.0
+L00599,Hesse,Industrial,Masonry,1,No,2004.0,2314000.0
+L00600,Saxony,Residential,Masonry,4,No,,429000.0
+L00601,Bavaria,Residential,Masonry,3,No,1933.0,298000.0
+L00602,Baden-Wuerttemberg,Commercial,Reinforced concrete,6,Yes,1928.0,437000.0
+L00603,Saxony,Residential,Masonry,2,Yes,2007.0,367000.0
+L00604,North Rhine-Westphalia,Residential,Timber,1,Yes,1982.0,219000.0
+L00605,Hesse,Commercial,Reinforced concrete,7,Yes,1962.0,1129000.0
+L00606,Bavaria,Residential,Reinforced concrete,4,Yes,1979.0,209000.0
+L00607,North Rhine-Westphalia,Industrial,Masonry,5,Yes,1928.0,3141000.0
+L00608,Lower Saxony,Residential,Reinforced concrete,5,Yes,1969.0,224000.0
+L00609,Baden-Wuerttemberg,Residential,Masonry,2,Yes,1889.0,734000.0
+L00610,Baden-Wuerttemberg,Residential,Masonry,3,Yes,2017.0,429000.0
+L00611,Rhineland-Palatinate,Industrial,Masonry,5,Yes,1903.0,1356000.0
+L00612,Hesse,Residential,Masonry,4,Yes,1888.0,419000.0
+L00613,North Rhine-Westphalia,Commercial,Steel,3,Yes,1974.0,1434000.0
+L00614,Hesse,Commercial,Masonry,11,No,,1420000.0
+L00615,North Rhine-Westphalia,,Masonry,4,Yes,1927.0,2992000.0
+L00616,Baden-Wuerttemberg,Residential,Masonry,2,Yes,1964.0,801000.0
+L00617,Bavaria,Residential,Masonry,1,Yes,,192000.0
+L00618,Hamburg,Commercial,Reinforced concrete,8,Yes,1998.0,1983000.0
+L00619,North Rhine-Westphalia,Residential,Masonry,5,No,1884.0,442000.0
+L00620,North Rhine-Westphalia,Residential,Reinforced concrete,2,Yes,1891.0,974000.0
+L00621,Bavaria,Commercial,Masonry,6,No,1972.0,2427000.0
+L00622,Hesse,Commercial,Masonry,4,Yes,1896.0,5992000.0
+L00623,North Rhine-Westphalia,Commercial,Masonry,5,Yes,1956.0,2125000.0
+L00624,Hesse,Residential,Masonry,1,Yes,1997.0,725000.0
+L00625,Hesse,Commercial,Reinforced concrete,10,Yes,1970.0,1370000.0
+L00626,Bavaria,Commercial,Masonry,8,No,,702000.0
+L00627,Hamburg,Residential,Masonry,1,Yes,1992.0,203000.0
+L00628,Baden-Wuerttemberg,Commercial,Masonry,4,No,1922.0,1657000.0
+L00629,Bavaria,Industrial,Masonry,9,Yes,1902.0,3581000.0
+L00630,North Rhine-Westphalia,Residential,Masonry,4,No,1939.0,214000.0
+L00631,Baden-Wuerttemberg,Residential,Reinforced concrete,5,Yes,1938.0,595000.0
+L00632,Baden-Wuerttemberg,Residential,,2,No,1992.0,297000.0
+L00633,Saxony,Commercial,Masonry,3,No,1979.0,876000.0
+L00634,Bavaria,Residential,Masonry,3,Yes,1988.0,302000.0
+L00635,North Rhine-Westphalia,Industrial,Masonry,2,No,1997.0,5631000.0
+L00636,North Rhine-Westphalia,Industrial,Masonry,12,No,1986.0,2343000.0
+L00637,Bavaria,Commercial,Timber,8,No,1999.0,1409000.0
+L00638,North Rhine-Westphalia,Commercial,Masonry,8,Yes,2019.0,1536000.0
+L00639,North Rhine-Westphalia,Residential,Masonry,4,No,2015.0,788000.0
+L00640,North Rhine-Westphalia,Residential,Steel,3,No,2005.0,904000.0
+L00641,Saxony,Commercial,Reinforced concrete,10,Yes,1946.0,1139000.0
+L00642,Hesse,Residential,Reinforced concrete,1,Yes,1966.0,481000.0
+L00643,Saxony,Residential,Reinforced concrete,3,Yes,1889.0,136000.0
+L00644,Lower Saxony,Residential,Masonry,4,No,1999.0,470000.0
+L00645,Lower Saxony,Residential,Reinforced concrete,4,Yes,1930.0,285000.0
+L00646,North Rhine-Westphalia,Residential,Masonry,4,Yes,1989.0,362000.0
+L00647,Bavaria,Industrial,Masonry,5,Yes,1956.0,1871000.0
+L00648,Saxony,Residential,Masonry,3,Yes,1964.0,136000.0
+L00649,North Rhine-Westphalia,Commercial,Masonry,2,Yes,1888.0,2070000.0
+L00650,North Rhine-Westphalia,Residential,Reinforced concrete,5,Yes,1905.0,471000.0
+L00651,Lower Saxony,Commercial,Reinforced concrete,11,Yes,2011.0,1610000.0
+L00652,North Rhine-Westphalia,Industrial,Masonry,2,Yes,1972.0,5645000.0
+L00653,Hesse,Residential,Reinforced concrete,5,No,1931.0,246000.0
+L00654,Saxony,Residential,Masonry,5,No,1969.0,859000.0
+L00655,North Rhine-Westphalia,Industrial,Masonry,5,Yes,1914.0,6451000.0
+L00656,North Rhine-Westphalia,Residential,Reinforced concrete,1,Yes,1906.0,464000.0
+L00657,Saxony,Industrial,Masonry,4,No,1980.0,5181000.0
+L00658,Rhineland-Palatinate,Industrial,Reinforced concrete,12,Yes,1994.0,12872000.0
+L00659,Baden-Wuerttemberg,Industrial,Steel,11,No,1999.0,3248000.0
+L00660,Baden-Wuerttemberg,Commercial,Reinforced concrete,7,No,,9242000.0
+L00661,North Rhine-Westphalia,Residential,Reinforced concrete,1,Yes,1947.0,426000.0
+L00662,Bavaria,Commercial,Masonry,9,No,2000.0,1495000.0
+L00663,Saxony,Residential,Masonry,4,Yes,1884.0,593000.0
+L00664,Rhineland-Palatinate,Residential,Masonry,3,Yes,1965.0,248000.0
+L00665,Lower Saxony,Industrial,Reinforced concrete,3,Yes,1975.0,1258000.0
+L00666,Saxony,Residential,Masonry,5,No,,391000.0
+L00667,North Rhine-Westphalia,Residential,Masonry,3,Yes,1894.0,238000.0
+L00668,Bavaria,Industrial,Steel,9,Yes,1906.0,3375000.0
+L00669,Baden-Wuerttemberg,Industrial,Masonry,7,No,1927.0,6917000.0
+L00670,Rhineland-Palatinate,Residential,Masonry,4,No,2013.0,148000.0
+L00671,Bavaria,Industrial,Masonry,11,No,1885.0,3749000.0
+L00672,Saxony,,Reinforced concrete,4,Yes,1910.0,4579000.0
+L00673,North Rhine-Westphalia,Commercial,Reinforced concrete,1,Yes,1987.0,1660000.0
+L00674,Saxony,Residential,Reinforced concrete,1,Yes,1932.0,390000.0
+L00675,Saxony,Residential,Masonry,5,No,1975.0,251000.0
+L00676,Saxony,Residential,Steel,1,No,1892.0,302000.0
+L00677,Bavaria,Residential,Masonry,2,Yes,2019.0,210000.0
+L00678,North Rhine-Westphalia,Residential,Masonry,4,Yes,1924.0,491000.0
+L00679,Lower Saxony,Residential,Reinforced concrete,3,Yes,1894.0,580000.0
+L00680,Hesse,Residential,Timber,1,Yes,,550000.0
+L00681,North Rhine-Westphalia,Residential,Masonry,3,Yes,1929.0,322000.0
+L00682,Baden-Wuerttemberg,Residential,Masonry,3,No,1958.0,191000.0
+L00683,Bavaria,Commercial,Masonry,1,Yes,1980.0,1272000.0
+L00684,Baden-Wuerttemberg,Residential,Timber,4,Yes,1945.0,252000.0
+L00685,Bavaria,Residential,Reinforced concrete,5,Yes,1921.0,616000.0
+L00686,Bavaria,Commercial,Reinforced concrete,2,No,1965.0,1919000.0
+L00687,Saxony,Commercial,Steel,9,No,1959.0,2832000.0
+L00688,Lower Saxony,Residential,Reinforced concrete,2,No,1991.0,467000.0
+L00689,Baden-Wuerttemberg,Residential,Reinforced concrete,3,No,1929.0,225000.0
+L00690,Baden-Wuerttemberg,,Masonry,10,No,1904.0,2894000.0
+L00691,Hesse,Residential,,1,Yes,1931.0,716000.0
+L00692,North Rhine-Westphalia,Residential,Masonry,2,No,2011.0,753000.0
+L00693,Rhineland-Palatinate,Commercial,Masonry,6,No,2006.0,1358000.0
+L00694,Saxony,Residential,Timber,5,No,1916.0,230000.0
+L00695,Hesse,Commercial,Reinforced concrete,4,No,1942.0,1546000.0
+L00696,Hesse,Commercial,Reinforced concrete,6,No,1960.0,1320000.0
+L00697,Saxony,Commercial,Reinforced concrete,12,Yes,2007.0,-50000.0
+L00698,Hesse,Residential,Reinforced concrete,4,Yes,2019.0,266000.0
+L00699,Hesse,Commercial,Masonry,7,No,1980.0,3066000.0
+L00700,Hamburg,Commercial,Masonry,8,No,1919.0,756000.0
+L00701,Baden-Wuerttemberg,Residential,Steel,5,Yes,1924.0,328000.0
+L00702,Lower Saxony,Residential,Masonry,1,Yes,2003.0,292000.0
+L00703,Bavaria,Industrial,Masonry,6,Yes,1910.0,3299000.0
+L00704,North Rhine-Westphalia,Residential,Reinforced concrete,3,Yes,2020.0,942000.0
+L00705,North Rhine-Westphalia,Residential,Masonry,2,No,1988.0,643000.0
+L00706,North Rhine-Westphalia,Residential,,4,Yes,1993.0,333000.0
+L00707,Lower Saxony,Residential,Timber,2,No,2010.0,554000.0
+L00708,North Rhine-Westphalia,Residential,Masonry,2,No,2014.0,275000.0
+L00709,North Rhine-Westphalia,Residential,Masonry,4,Yes,1890.0,178000.0
+L00710,Hesse,Residential,Reinforced concrete,5,No,2022.0,477000.0
+L00711,Hesse,Residential,Masonry,4,No,1929.0,1343000.0
+L00712,North Rhine-Westphalia,Industrial,,9,No,1910.0,6920000.0
+L00713,Rhineland-Palatinate,Residential,Steel,1,No,1978.0,356000.0
+L00714,Hamburg,Industrial,Masonry,9,Yes,2000.0,4861000.0
+L00715,Saxony,Residential,Timber,1,No,1986.0,217000.0
+L00716,Lower Saxony,Residential,Steel,5,No,1888.0,393000.0
+L00717,North Rhine-Westphalia,Commercial,Steel,10,No,1995.0,1340000.0
+L00718,Hesse,Commercial,Masonry,4,Yes,1915.0,2598000.0
+L00719,Bavaria,Commercial,Masonry,10,No,,755000.0
+L00720,North Rhine-Westphalia,Residential,Masonry,2,No,1892.0,374000.0
+L00721,Rhineland-Palatinate,Commercial,Reinforced concrete,12,Yes,1885.0,723000.0
+L00722,North Rhine-Westphalia,Residential,Reinforced concrete,4,Yes,1995.0,568000.0
+L00723,North Rhine-Westphalia,Industrial,Timber,7,Yes,1919.0,2213000.0
+L00724,Hamburg,Industrial,Masonry,10,Yes,1914.0,4903000.0
+L00725,Saxony,Commercial,Masonry,2,Yes,1926.0,1714000.0
+L00726,Bavaria,Commercial,Reinforced concrete,12,No,,675000.0
+L00727,North Rhine-Westphalia,Industrial,Reinforced concrete,150,Yes,1999.0,4435000.0
+L00728,Baden-Wuerttemberg,Commercial,Masonry,6,No,1880.0,1469000.0
+L00729,Lower Saxony,Residential,Masonry,2,Yes,1911.0,481000.0
+L00730,Bavaria,Residential,,5,No,1973.0,245000.0
+L00731,Bavaria,Residential,Masonry,5,Yes,1982.0,580000.0
+L00732,Baden-Wuerttemberg,Residential,Masonry,1,Yes,1966.0,423000.0
+L00733,Rhineland-Palatinate,Residential,Timber,5,No,2020.0,480000.0
+L00734,North Rhine-Westphalia,Residential,Masonry,5,Yes,1981.0,280000.0
+L00735,Baden-Wuerttemberg,Residential,Timber,1,No,1919.0,301000.0
+L00736,North Rhine-Westphalia,Residential,Masonry,5,No,1984.0,360000.0
+L00737,Baden-Wuerttemberg,Residential,Masonry,2,No,1955.0,563000.0
+L00738,North Rhine-Westphalia,Commercial,Masonry,5,No,1889.0,3382000.0
+L00739,Hesse,Industrial,,6,No,1922.0,1997000.0
+L00740,Hesse,Residential,Reinforced concrete,4,Yes,1957.0,513000.0
+L00741,Saxony,Commercial,Masonry,6,Yes,2014.0,844000.0
+L00742,North Rhine-Westphalia,Residential,,4,Yes,1994.0,864000.0
+L00743,Saxony,Commercial,Reinforced concrete,1,No,1916.0,1951000.0
+L00744,Baden-Wuerttemberg,Residential,Masonry,1,Yes,1993.0,698000.0
+L00745,Saxony,Residential,Masonry,1,No,1900.0,385000.0
+L00746,Bavaria,Residential,Masonry,1,No,1982.0,614000.0
+L00747,Bavaria,Commercial,Reinforced concrete,8,No,2008.0,1224000.0
+L00748,Bavaria,Residential,Reinforced concrete,3,Yes,2018.0,706000.0
+L00749,Hesse,Residential,Reinforced concrete,3,No,1935.0,325000.0
+L00750,North Rhine-Westphalia,Commercial,Masonry,11,No,1973.0,1085000.0
+L00751,North Rhine-Westphalia,Commercial,Timber,10,Yes,1971.0,1008000.0
+L00752,North Rhine-Westphalia,Residential,Timber,2,No,1997.0,673000.0
+L00753,Saxony,Commercial,,1,Yes,,1112000.0
+L00754,Hamburg,Residential,Masonry,1,Yes,1945.0,609000.0
+L00755,Baden-Wuerttemberg,Residential,Masonry,5,Yes,1894.0,217000.0
+L00756,Lower Saxony,Residential,Masonry,3,Yes,1955.0,349000.0
+L00757,Hesse,Commercial,Masonry,2,No,1917.0,999000.0
+L00758,Saxony,Commercial,Masonry,9,Yes,1884.0,1062000.0
+L00759,Hamburg,Commercial,Masonry,5,Yes,1931.0,1625000.0
+L00760,Baden-Wuerttemberg,Commercial,Masonry,11,Yes,1948.0,969000.0
+L00761,Bavaria,Commercial,Timber,8,No,1903.0,925000.0
+L00762,Lower Saxony,Industrial,Timber,2,Yes,1896.0,2275000.0
+L00763,Lower Saxony,Residential,Reinforced concrete,3,Yes,2002.0,301000.0
+L00764,North Rhine-Westphalia,Residential,Masonry,1,Yes,1952.0,425000.0
+L00765,North Rhine-Westphalia,Industrial,Masonry,12,Yes,1881.0,5650000.0
+L00766,Hamburg,Residential,Steel,1,No,1911.0,735000.0
+L00767,Bavaria,Residential,Masonry,4,No,1969.0,180000.0
+L00768,Saxony,Industrial,Masonry,2,No,1881.0,2475000.0
+L00769,Saxony,Residential,Masonry,1,No,1917.0,165000.0
+L00770,Rhineland-Palatinate,Residential,Masonry,4,No,1957.0,190000.0
+L00771,Hesse,Industrial,,8,Yes,1985.0,2975000.0
+L00772,Lower Saxony,Commercial,Steel,8,No,1965.0,1032000.0
+L00773,Baden-Wuerttemberg,Residential,,5,No,1944.0,670000.0
+L00774,Hamburg,Residential,Reinforced concrete,1,Yes,2024.0,408000.0
+L00775,Hamburg,Residential,Masonry,1,No,1960.0,221000.0
+L00776,Hamburg,Residential,Reinforced concrete,2,No,2019.0,578000.0
+L00777,Saxony,Commercial,Timber,3,No,1961.0,812000.0
+L00778,Saxony,,Reinforced concrete,4,Yes,1965.0,517000.0
+L00779,North Rhine-Westphalia,Commercial,Masonry,2,No,1979.0,2597000.0
+L00780,North Rhine-Westphalia,Industrial,Masonry,2,Yes,1974.0,8025000.0
+L00781,Bavaria,Residential,Steel,3,Yes,2010.0,1620000.0
+L00782,Bavaria,Commercial,Steel,7,Yes,1999.0,1142000.0
+L00783,Saxony,Commercial,Reinforced concrete,6,No,1915.0,4524000.0
+L00784,North Rhine-Westphalia,Residential,Timber,3,No,1976.0,547000.0
+L00785,Saxony,Residential,Masonry,3,No,1884.0,304000.0
+L00786,Bavaria,Commercial,Masonry,12,Yes,1880.0,1352000.0
+L00787,Baden-Wuerttemberg,Commercial,Steel,2,No,1981.0,1878000.0
+L00788,Bavaria,Industrial,Masonry,4,Yes,1949.0,1437000.0
+L00789,Saxony,Residential,Masonry,2,Yes,1888.0,360000.0
+L00790,Bavaria,Residential,Masonry,5,No,1980.0,176000.0
+L00791,Hesse,Residential,Masonry,5,No,1921.0,621000.0
+L00792,Hamburg,Residential,Masonry,4,Yes,1950.0,232000.0
+L00793,North Rhine-Westphalia,Residential,Reinforced concrete,3,No,1938.0,356000.0
+L00794,North Rhine-Westphalia,Residential,Reinforced concrete,5,No,1964.0,446000.0
+L00795,Lower Saxony,Industrial,Masonry,8,Yes,1985.0,3073000.0
+L00796,North Rhine-Westphalia,Commercial,Masonry,10,Yes,2023.0,2158000.0
+L00797,North Rhine-Westphalia,Residential,Timber,3,Yes,1940.0,318000.0
+L00798,Bavaria,Commercial,Timber,4,Yes,1930.0,3517000.0
+L00799,Hamburg,Residential,Masonry,1,Yes,1944.0,488000.0
+L00800,Hesse,Residential,Timber,5,Yes,1896.0,485000.0
+L00801,North Rhine-Westphalia,Commercial,Reinforced concrete,9,Yes,1980.0,1734000.0
+L00802,Baden-Wuerttemberg,Commercial,Masonry,4,Yes,1930.0,522000.0
+L00803,Rhineland-Palatinate,Commercial,Reinforced concrete,5,No,1919.0,1008000.0
+L00804,Lower Saxony,Residential,Masonry,5,No,1897.0,273000.0
+L00805,Saxony,Residential,Masonry,2,No,1891.0,443000.0
+L00806,Hamburg,,,4,Yes,1902.0,527000.0
+L00807,Saxony,Commercial,Reinforced concrete,10,Yes,1908.0,1124000.0
+L00808,North Rhine-Westphalia,Commercial,Reinforced concrete,5,Yes,1991.0,837000.0
+L00809,North Rhine-Westphalia,Industrial,Timber,2,Yes,1968.0,3388000.0
+L00810,Lower Saxony,Industrial,Timber,12,No,1981.0,2411000.0
+L00811,Bavaria,Residential,Masonry,4,No,1991.0,979000.0
+L00812,Saxony,Commercial,Timber,8,No,1929.0,1353000.0
+L00813,North Rhine-Westphalia,,Masonry,1,Yes,2018.0,5652000.0
+L00814,Saxony,Residential,Masonry,1,Yes,1986.0,453000.0
+L00815,Saxony,Residential,Masonry,5,Yes,1938.0,232000.0
+L00816,Baden-Wuerttemberg,Residential,,2,Yes,2023.0,393000.0
+L00817,Saxony,Commercial,Timber,1,No,1918.0,432000.0
+L00818,Lower Saxony,Commercial,Masonry,12,Yes,2019.0,921000.0
+L00819,Hesse,Residential,Masonry,2,Yes,1910.0,384000.0
+L00820,Saxony,Industrial,Reinforced concrete,8,Yes,1960.0,5350000.0
+L00821,North Rhine-Westphalia,Residential,Steel,2,Yes,1929.0,202000.0
+L00822,Rhineland-Palatinate,Commercial,Masonry,12,Yes,1945.0,1137000.0
+L00823,North Rhine-Westphalia,Residential,Timber,5,No,1989.0,606000.0
+L00824,Rhineland-Palatinate,Commercial,,11,Yes,1963.0,2041000.0
+L00825,Hesse,Residential,Masonry,4,Yes,1927.0,239000.0
+L00826,Hesse,Residential,Reinforced concrete,5,No,1959.0,233000.0
+L00827,Rhineland-Palatinate,Residential,Masonry,4,Yes,1941.0,380000.0
+L00828,Lower Saxony,Commercial,Reinforced concrete,5,Yes,1918.0,1727000.0
+L00829,Hesse,Commercial,Masonry,7,Yes,1971.0,1150000.0
+L00830,Lower Saxony,Residential,Masonry,5,No,1992.0,208000.0
+L00831,Hesse,Industrial,Masonry,4,Yes,1964.0,19466000.0
+L00832,Hesse,Residential,Masonry,5,Yes,1995.0,213000.0
+L00833,Bavaria,,Steel,4,No,1929.0,541000.0
+L00834,North Rhine-Westphalia,Residential,Reinforced concrete,4,No,1965.0,635000.0
+L00835,Saxony,Residential,,1,Yes,1967.0,507000.0
+L00836,Bavaria,Residential,Masonry,2,No,1962.0,547000.0
+L00837,Saxony,Commercial,Reinforced concrete,2,No,2001.0,857000.0
+L00838,Hesse,Residential,Masonry,1,No,2004.0,391000.0
+L00839,North Rhine-Westphalia,Residential,Masonry,4,Yes,2024.0,474000.0
+L00840,Hesse,Residential,Steel,1,No,1897.0,435000.0
+L00841,North Rhine-Westphalia,Residential,Reinforced concrete,5,Yes,1925.0,415000.0
+L00842,Hesse,Residential,Masonry,4,No,1903.0,350000.0
+L00843,North Rhine-Westphalia,Residential,Reinforced concrete,5,No,,683000.0
+L00844,Saxony,Residential,Masonry,5,No,1948.0,283000.0
+L00845,Baden-Wuerttemberg,Commercial,Reinforced concrete,1,No,1925.0,802000.0
+L00846,Rhineland-Palatinate,Commercial,Masonry,4,No,1976.0,1297000.0
+L00847,North Rhine-Westphalia,Residential,Timber,1,Yes,1987.0,150000.0
+L00848,North Rhine-Westphalia,Residential,Steel,3,Yes,2015.0,647000.0
+L00849,Bavaria,Commercial,Reinforced concrete,9,Yes,1966.0,4618000.0
+L00850,Baden-Wuerttemberg,Residential,Masonry,5,No,1979.0,650000.0
+L00851,North Rhine-Westphalia,Residential,Masonry,3,Yes,1957.0,138000.0
+L00852,Hamburg,Industrial,Masonry,3,No,1937.0,3288000.0
+L00853,Rhineland-Palatinate,Residential,Masonry,4,Yes,2020.0,233000.0
+L00854,Rhineland-Palatinate,,Masonry,3,No,1895.0,338000.0
+L00855,North Rhine-Westphalia,Residential,Reinforced concrete,5,Yes,1884.0,583000.0
+L00856,Baden-Wuerttemberg,Residential,,5,Yes,1913.0,554000.0
+L00857,Bavaria,Commercial,Masonry,6,No,2010.0,2183000.0
+L00858,North Rhine-Westphalia,Commercial,Steel,10,Yes,1926.0,501000.0
+L00859,Bavaria,Residential,Masonry,2,No,1895.0,280000.0
+L00860,North Rhine-Westphalia,Residential,Steel,5,No,2020.0,433000.0
+L00861,Saxony,Residential,Masonry,2,No,1989.0,0.0
+L00862,North Rhine-Westphalia,Residential,Masonry,5,Yes,2014.0,674000.0
+L00863,Bavaria,Residential,Masonry,4,Yes,1884.0,758000.0
+L00864,Bavaria,Residential,Reinforced concrete,2,No,1977.0,282000.0
+L00865,North Rhine-Westphalia,Commercial,Timber,1,Yes,1997.0,1591000.0
+L00866,Lower Saxony,Residential,Masonry,5,Yes,2007.0,398000.0
+L00867,Bavaria,Commercial,Reinforced concrete,1,No,2010.0,1366000.0
+L00868,Bavaria,Residential,Masonry,3,No,2018.0,706000.0
+L00869,Bavaria,Residential,Masonry,1,Yes,2021.0,701000.0
+L00870,Bavaria,Residential,Masonry,1,Yes,1995.0,277000.0
+L00871,North Rhine-Westphalia,Commercial,Masonry,7,Yes,1974.0,2321000.0
+L00872,Rhineland-Palatinate,Residential,Masonry,4,No,1960.0,603000.0
+L00873,North Rhine-Westphalia,Residential,Masonry,1,Yes,1965.0,466000.0
+L00874,North Rhine-Westphalia,Residential,Reinforced concrete,3,Yes,2010.0,484000.0
+L00875,Saxony,Residential,Masonry,5,Yes,1947.0,639000.0
+L00876,North Rhine-Westphalia,Residential,Masonry,3,Yes,1957.0,289000.0
+L00877,North Rhine-Westphalia,Residential,Masonry,1,No,1914.0,757000.0
+L00878,North Rhine-Westphalia,Commercial,Steel,1,No,1884.0,3821000.0
+L00879,Saxony,Residential,Masonry,3,No,1960.0,457000.0
+L00880,Saxony,Residential,Masonry,3,No,1952.0,281000.0
+L00881,North Rhine-Westphalia,Residential,Masonry,4,No,1880.0,446000.0
+L00882,Lower Saxony,Commercial,Reinforced concrete,10,Yes,1993.0,2145000.0
+L00883,North Rhine-Westphalia,Commercial,Masonry,11,Yes,1961.0,1135000.0
+L00884,Baden-Wuerttemberg,Commercial,Reinforced concrete,10,Yes,1964.0,6107000.0
+L00885,Lower Saxony,Residential,Reinforced concrete,2,Yes,1959.0,567000.0
+L00886,Bavaria,Residential,Masonry,4,Yes,1983.0,251000.0
+L00887,Baden-Wuerttemberg,Residential,Timber,5,Yes,1940.0,356000.0
+L00888,Bavaria,Residential,Steel,3,No,2008.0,475000.0
+L00889,Saxony,Commercial,Masonry,5,Yes,2024.0,828000.0
+L00890,Lower Saxony,Residential,Masonry,1,No,1891.0,280000.0
+L00891,Bavaria,Residential,Reinforced concrete,5,No,2005.0,553000.0
+L00892,Bavaria,Residential,Masonry,2,No,2031.0,212000.0
+L00893,Bavaria,Residential,Timber,3,No,1986.0,410000.0
+L00894,Rhineland-Palatinate,Commercial,Steel,1,No,1962.0,1622000.0
+L00895,Saxony,Commercial,Masonry,10,Yes,1927.0,808000.0
+L00896,Saxony,Commercial,,9,Yes,1940.0,1463000.0
+L00897,Rhineland-Palatinate,Industrial,Masonry,12,No,1935.0,5788000.0
+L00898,Hamburg,Commercial,Reinforced concrete,12,No,1935.0,1475000.0
+L00899,Baden-Wuerttemberg,Commercial,Masonry,7,Yes,1968.0,1072000.0
+L00900,Bavaria,Commercial,Masonry,12,Yes,1917.0,887000.0
+L00901,North Rhine-Westphalia,Residential,Steel,4,Yes,1992.0,527000.0
+L00902,North Rhine-Westphalia,Industrial,Masonry,4,No,2007.0,2722000.0
+L00903,Saxony,Residential,Timber,4,No,1971.0,700000.0
+L00904,Lower Saxony,Residential,Masonry,2,No,2018.0,904000.0
+L00905,Baden-Wuerttemberg,Residential,Timber,5,Yes,1995.0,430000.0
+L00906,Rhineland-Palatinate,Industrial,Masonry,12,Yes,1943.0,11402000.0
+L00907,Bavaria,Residential,Masonry,3,Yes,1996.0,326000.0
+L00908,Baden-Wuerttemberg,Industrial,Masonry,7,No,1951.0,2639000.0
+L00909,Hamburg,Residential,Reinforced concrete,2,Yes,2007.0,503000.0
+L00910,Bavaria,Industrial,Masonry,11,Yes,1934.0,5846000.0
+L00911,Hamburg,Residential,Masonry,1,No,2005.0,298000.0
+L00912,Bavaria,Residential,Reinforced concrete,3,Yes,1897.0,331000.0
+L00913,Hamburg,Commercial,Reinforced concrete,10,No,1953.0,1044000.0
+L00914,Bavaria,Residential,Masonry,4,No,1966.0,129000.0
+L00915,Baden-Wuerttemberg,Residential,Reinforced concrete,5,Yes,1892.0,336000.0
+L00916,Baden-Wuerttemberg,Residential,Masonry,4,No,1940.0,295000.0
+L00917,North Rhine-Westphalia,Residential,,2,Yes,,489000.0
+L00918,North Rhine-Westphalia,Commercial,Timber,11,Yes,2006.0,1966000.0
+L00919,Lower Saxony,Residential,Masonry,2,Yes,1896.0,304000.0
+L00920,Hesse,Commercial,Reinforced concrete,12,No,1892.0,610000.0
+L00921,Saxony,Residential,Masonry,3,No,1909.0,316000.0
+L00922,Baden-Wuerttemberg,Residential,Masonry,5,No,1975.0,668000.0
+L00923,North Rhine-Westphalia,Industrial,Reinforced concrete,7,No,1966.0,2196000.0
+L00924,North Rhine-Westphalia,Industrial,Reinforced concrete,10,No,1889.0,3041000.0
+L00925,Saxony,Residential,Masonry,1,Yes,,641000.0
+L00926,North Rhine-Westphalia,Commercial,Timber,1,Yes,1968.0,1585000.0
+L00927,Hesse,Residential,Timber,1,Yes,1999.0,623000.0
+L00928,Baden-Wuerttemberg,Residential,Masonry,3,No,1976.0,456000.0
+L00929,Lower Saxony,Residential,Masonry,4,Yes,1988.0,453000.0
+L00930,Bavaria,Residential,Masonry,3,Yes,1919.0,337000.0
+L00931,Hamburg,Residential,Reinforced concrete,4,No,1895.0,413000.0
+L00932,Rhineland-Palatinate,Commercial,Masonry,8,Yes,1902.0,2050000.0
+L00933,Bavaria,Residential,Timber,3,Yes,1977.0,337000.0
+L00934,North Rhine-Westphalia,Industrial,Masonry,2,Yes,1925.0,6484000.0
+L00935,Hesse,Residential,Masonry,2,No,1912.0,439000.0
+L00936,Baden-Wuerttemberg,Commercial,Steel,5,Yes,1931.0,2314000.0
+L00937,North Rhine-Westphalia,Residential,Timber,5,No,1935.0,401000.0
+L00938,North Rhine-Westphalia,Commercial,Masonry,2,No,2003.0,2339000.0
+L00939,Saxony,Residential,Masonry,3,No,2010.0,653000.0
+L00940,Hesse,Residential,Reinforced concrete,4,No,1913.0,204000.0
+L00941,North Rhine-Westphalia,Residential,,4,Yes,1988.0,459000.0
+L00942,Hesse,Industrial,Timber,8,No,1951.0,16295000.0
+L00943,Saxony,Commercial,Reinforced concrete,10,No,2009.0,2008000.0
+L00944,Baden-Wuerttemberg,Residential,Masonry,5,No,2018.0,147000.0
+L00945,Bavaria,Residential,Masonry,2,Yes,1888.0,746000.0
+L00946,North Rhine-Westphalia,Residential,Masonry,5,Yes,1974.0,455000.0
+L00947,Bavaria,Residential,Masonry,1,No,,421000.0
+L00948,Bavaria,Residential,Masonry,3,Yes,,501000.0
+L00949,Bavaria,Industrial,Reinforced concrete,1,Yes,2002.0,9062000.0
+L00950,Saxony,Residential,,5,No,1880.0,400000.0
+L00951,Bavaria,Residential,Timber,2,Yes,2017.0,242000.0
+L00952,North Rhine-Westphalia,Residential,Masonry,5,Yes,1939.0,342000.0
+L00953,Baden-Wuerttemberg,Residential,Reinforced concrete,3,Yes,2001.0,137000.0
+L00954,Bavaria,Residential,Masonry,4,No,1887.0,159000.0
+L00955,Hesse,Residential,Timber,5,Yes,1946.0,331000.0
+L00956,Saxony,Residential,Masonry,4,Yes,1980.0,571000.0
+L00957,North Rhine-Westphalia,Commercial,Masonry,8,No,2023.0,2029000.0
+L00958,Saxony,Industrial,Masonry,1,Yes,2021.0,3924000.0
+L00959,Hamburg,Residential,Reinforced concrete,1,Yes,2016.0,429000.0
+L00960,North Rhine-Westphalia,Residential,Steel,4,Yes,1887.0,637000.0
+L00961,North Rhine-Westphalia,Commercial,Timber,10,No,1981.0,1862000.0
+L00962,Bavaria,Residential,Masonry,4,Yes,1976.0,515000.0
+L00963,Saxony,Residential,Masonry,5,No,1934.0,395000.0
+L00964,Hamburg,Residential,Reinforced concrete,3,Yes,1969.0,313000.0
+L00965,North Rhine-Westphalia,Industrial,Reinforced concrete,2,Yes,,2623000.0
+L00966,North Rhine-Westphalia,Commercial,Timber,2,No,1905.0,4039000.0
+L00967,Saxony,Residential,Reinforced concrete,1,Yes,1980.0,299000.0
+L00968,Rhineland-Palatinate,Residential,Timber,3,Yes,2013.0,560000.0
+L00969,North Rhine-Westphalia,Industrial,Reinforced concrete,5,No,1925.0,2624000.0
+L00970,Lower Saxony,,Masonry,3,Yes,2015.0,138000.0
+L00971,Bavaria,Residential,Steel,3,Yes,1901.0,325000.0
+L00972,Hesse,Commercial,Masonry,3,No,1907.0,676000.0
+L00973,Baden-Wuerttemberg,Commercial,Masonry,1,Yes,2021.0,1173000.0
+L00974,Bavaria,Residential,Reinforced concrete,2,Yes,1940.0,223000.0
+L00975,Baden-Wuerttemberg,Residential,Reinforced concrete,1,Yes,1938.0,528000.0
+L00976,Hesse,Residential,Reinforced concrete,1,Yes,1966.0,333000.0
+L00977,Lower Saxony,Industrial,Reinforced concrete,6,No,1942.0,10238000.0
+L00978,Baden-Wuerttemberg,Residential,Masonry,3,Yes,2010.0,818000.0
+L00979,North Rhine-Westphalia,Residential,Timber,5,Yes,1911.0,1069000.0
+L00980,North Rhine-Westphalia,Commercial,Reinforced concrete,10,Yes,1967.0,1538000.0
+L00981,Hamburg,Industrial,Masonry,7,Yes,1974.0,4317000.0
+L00982,Saxony,Residential,Reinforced concrete,5,Yes,1887.0,405000.0
+L00983,Baden-Wuerttemberg,Residential,Masonry,2,No,2009.0,744000.0
+L00984,Baden-Wuerttemberg,Residential,Reinforced concrete,4,No,1880.0,290000.0
+L00985,Lower Saxony,Residential,Masonry,2,No,,528000.0
+L00986,Bavaria,Commercial,Masonry,4,No,2016.0,807000.0
+L00987,North Rhine-Westphalia,Residential,Masonry,4,Yes,1947.0,212000.0
+L00988,Hamburg,Industrial,,10,No,2023.0,4312000.0
+L00989,Baden-Wuerttemberg,Industrial,Reinforced concrete,5,Yes,1888.0,1334000.0
+L00990,North Rhine-Westphalia,Residential,Masonry,2,No,1995.0,253000.0
+L00991,Bavaria,Residential,Masonry,2,Yes,2022.0,451000.0
+L00992,Hesse,Industrial,Masonry,10,No,1966.0,1712000.0
+L00993,Saxony,Commercial,Reinforced concrete,7,Yes,2015.0,1377000.0
+L00994,Lower Saxony,,Timber,8,No,1930.0,738000.0
+L00995,Baden-Wuerttemberg,Residential,Reinforced concrete,5,No,1930.0,471000.0
+L00996,Hesse,Residential,Steel,5,No,1882.0,420000.0
+L00997,Bavaria,Commercial,,6,No,2008.0,2987000.0
+L00998,North Rhine-Westphalia,Residential,Timber,3,Yes,1939.0,701000.0
+L00999,Hamburg,Residential,Reinforced concrete,3,Yes,1910.0,460000.0
+L01000,Rhineland-Palatinate,Residential,Timber,1,Yes,1975.0,530000.0
+L01001,Rhineland-Palatinate,Commercial,Masonry,10,No,1999.0,778000.0
+L01002,Bavaria,Residential,Masonry,5,No,1921.0,356000.0
+L01003,Hesse,Commercial,Masonry,5,Yes,1880.0,3947000.0
+L01004,Rhineland-Palatinate,Residential,Masonry,2,No,1963.0,485000.0
+L01005,Bavaria,Commercial,Reinforced concrete,10,Yes,1975.0,1150000.0
+L01006,Baden-Wuerttemberg,Residential,Masonry,2,No,1882.0,302000.0
+L01007,Bavaria,Industrial,Timber,1,Yes,1906.0,3093000.0
+L01008,Saxony,Residential,Masonry,4,No,1886.0,312000.0
+L01009,Saxony,Commercial,Masonry,11,No,1892.0,959000.0
+L01010,Lower Saxony,Residential,Masonry,4,No,1888.0,263000.0
+L01011,North Rhine-Westphalia,Commercial,Masonry,3,No,1956.0,2052000.0
+L01012,Baden-Wuerttemberg,Residential,Masonry,1,Yes,1975.0,334000.0
+L01013,Lower Saxony,Residential,Masonry,2,Yes,1924.0,313000.0
+L01014,North Rhine-Westphalia,Commercial,Masonry,4,Yes,1957.0,1244000.0
+L01015,North Rhine-Westphalia,Residential,Reinforced concrete,2,No,1928.0,135000.0
+L01016,Rhineland-Palatinate,Residential,Masonry,4,Yes,1903.0,181000.0
+L01017,Saxony,Residential,Masonry,1,Yes,1950.0,495000.0
+L01018,Bavaria,Residential,Reinforced concrete,5,Yes,2002.0,366000.0
+L01019,Hamburg,Commercial,Reinforced concrete,8,No,1912.0,873000.0
+L01020,Hesse,Industrial,Reinforced concrete,12,Yes,,7520000.0
+L01021,Lower Saxony,Residential,Masonry,1,Yes,1895.0,258000.0
+L01022,Bavaria,Commercial,Masonry,6,Yes,1908.0,1329000.0
+L01023,Hamburg,Residential,Masonry,1,No,1989.0,433000.0
+L01024,Saxony,Residential,,2,No,1917.0,255000.0
+L01025,Rhineland-Palatinate,Residential,Masonry,2,Yes,2001.0,262000.0
+L01026,Bavaria,Residential,Timber,2,Yes,2000.0,399000.0
+L01027,Saxony,Residential,Masonry,2,Yes,1926.0,575000.0
+L01028,Lower Saxony,Residential,Timber,1,Yes,1902.0,615000.0
+L01029,Bavaria,Industrial,Steel,9,No,1967.0,3524000.0
+L01030,North Rhine-Westphalia,Commercial,Reinforced concrete,4,Yes,1884.0,705000.0
+L01031,Saxony,Residential,Timber,3,Yes,1983.0,368000.0
+L01032,Saxony,Residential,Timber,2,Yes,1924.0,234000.0
+L01033,Hesse,Residential,Masonry,3,No,1881.0,282000.0
+L01034,Baden-Wuerttemberg,Commercial,Masonry,2,Yes,1897.0,944000.0
+L01035,North Rhine-Westphalia,Commercial,Steel,11,Yes,,1221000.0
+L01036,Bavaria,Commercial,Reinforced concrete,12,No,1973.0,1820000.0
+L01037,Baden-Wuerttemberg,Residential,Timber,4,No,1970.0,227000.0
+L01038,Lower Saxony,Residential,Masonry,5,No,1925.0,565000.0
+L01039,North Rhine-Westphalia,Commercial,Reinforced concrete,4,No,1931.0,1310000.0
+L01040,Saxony,Residential,Reinforced concrete,2,Yes,1966.0,447000.0
+L01041,Baden-Wuerttemberg,Industrial,Reinforced concrete,5,Yes,1938.0,4282000.0
+L01042,North Rhine-Westphalia,Residential,Steel,3,Yes,,652000.0
+L01043,North Rhine-Westphalia,Residential,Steel,3,Yes,2006.0,273000.0
+L01044,Bavaria,Commercial,Timber,9,No,1926.0,4358000.0
+L01045,North Rhine-Westphalia,Commercial,Masonry,7,No,1988.0,1949000.0
+L01046,North Rhine-Westphalia,Residential,Masonry,5,Yes,2014.0,796000.0
+L01047,Lower Saxony,Residential,Masonry,4,No,1989.0,300000.0
+L01048,Baden-Wuerttemberg,Residential,Masonry,4,No,2022.0,475000.0
+L01049,Saxony,Industrial,Reinforced concrete,9,Yes,1910.0,8254000.0
+L01050,Hesse,Commercial,Masonry,9,Yes,1964.0,2546000.0
+L01051,Hamburg,Residential,Masonry,2,Yes,1992.0,287000.0
+L01052,Hamburg,Residential,Steel,5,No,1952.0,255000.0
+L01053,Baden-Wuerttemberg,Commercial,Masonry,12,Yes,1931.0,2893000.0
+L01054,Hesse,Residential,Timber,3,Yes,1891.0,233000.0
+L01055,Bavaria,Residential,Reinforced concrete,1,Yes,1991.0,994000.0
+L01056,North Rhine-Westphalia,Residential,Masonry,3,Yes,1974.0,500000.0
+L01057,Rhineland-Palatinate,Commercial,Masonry,5,Yes,,1610000.0
+L01058,Baden-Wuerttemberg,Commercial,Reinforced concrete,12,Yes,,1314000.0
+L01059,Saxony,Residential,Masonry,4,Yes,,387000.0
+L01060,Lower Saxony,Residential,Steel,5,No,1959.0,1686000.0
+L01061,Rhineland-Palatinate,Commercial,Timber,1,No,1991.0,1629000.0
+L01062,Rhineland-Palatinate,Commercial,Reinforced concrete,10,Yes,1916.0,2346000.0
+L01063,Saxony,Commercial,Reinforced concrete,11,Yes,1932.0,1584000.0
+L01064,Bavaria,Commercial,Masonry,3,Yes,1902.0,729000.0
+L01065,Lower Saxony,Commercial,Masonry,3,No,1890.0,685000.0
+L01066,Bavaria,Commercial,Reinforced concrete,5,Yes,1964.0,7564000.0
+L01067,Rhineland-Palatinate,Residential,Masonry,3,Yes,1908.0,361000.0
+L01068,Bavaria,Residential,Masonry,1,Yes,1880.0,250000.0
+L01069,Rhineland-Palatinate,Residential,Steel,1,Yes,1946.0,776000.0
+L01070,Hesse,Residential,Masonry,2,No,1903.0,735000.0
+L01071,Bavaria,Residential,Masonry,2,Yes,1882.0,323000.0
+L01072,Lower Saxony,Commercial,Masonry,8,No,1901.0,661000.0
+L01073,Baden-Wuerttemberg,Residential,Masonry,3,Yes,1940.0,401000.0
+L01074,Baden-Wuerttemberg,Commercial,Masonry,2,Yes,2012.0,3073000.0
+L01075,Lower Saxony,Residential,Steel,5,No,1993.0,335000.0
+L01076,Baden-Wuerttemberg,Residential,,5,No,1983.0,626000.0
+L01077,Bavaria,Residential,,5,No,,307000.0
+L01078,North Rhine-Westphalia,Residential,Masonry,1,Yes,1992.0,477000.0
+L01079,Saxony,Residential,Masonry,2,No,1989.0,294000.0
+L01080,Bavaria,Residential,Masonry,5,No,1952.0,340000.0
+L01081,Baden-Wuerttemberg,Industrial,Masonry,5,No,1914.0,772000.0
+L01082,North Rhine-Westphalia,Residential,Reinforced concrete,3,No,1982.0,690000.0
+L01083,Hesse,Residential,Timber,4,Yes,1996.0,203000.0
+L01084,North Rhine-Westphalia,Residential,Masonry,2,No,1952.0,569000.0
+L01085,Baden-Wuerttemberg,Residential,Reinforced concrete,5,Yes,1985.0,530000.0
+L01086,Hesse,Residential,Masonry,5,Yes,1938.0,441000.0
+L01087,Hamburg,Residential,Reinforced concrete,3,Yes,1978.0,437000.0
+L01088,North Rhine-Westphalia,Residential,Timber,1,Yes,1900.0,530000.0
+L01089,Baden-Wuerttemberg,Residential,Masonry,5,No,1925.0,721000.0
+L01090,Bavaria,Commercial,Reinforced concrete,2,Yes,1968.0,1644000.0
+L01091,Bavaria,Industrial,Timber,3,Yes,1890.0,4689000.0
+L01092,Lower Saxony,Residential,Reinforced concrete,2,Yes,1948.0,258000.0
+L01093,Baden-Wuerttemberg,Residential,Masonry,1,No,1948.0,582000.0
+L01094,Bavaria,Residential,Masonry,5,Yes,1951.0,517000.0
+L01095,North Rhine-Westphalia,Residential,Reinforced concrete,4,No,1933.0,463000.0
+L01096,Bavaria,Residential,Reinforced concrete,4,Yes,2011.0,441000.0
+L01097,Baden-Wuerttemberg,Commercial,Masonry,3,Yes,1955.0,6144000.0
+L01098,Rhineland-Palatinate,Residential,Masonry,5,Yes,2012.0,284000.0
+L01099,Baden-Wuerttemberg,Commercial,,11,Yes,2019.0,777000.0
+L01100,Hesse,Residential,Masonry,4,No,1938.0,470000.0
+L01101,North Rhine-Westphalia,Residential,Reinforced concrete,3,Yes,1947.0,528000.0
+L01102,Hamburg,Commercial,Steel,6,Yes,1934.0,4030000.0
+L01103,Baden-Wuerttemberg,Residential,Timber,4,Yes,1934.0,676000.0
+L01104,Hesse,Commercial,Masonry,12,No,1949.0,1507000.0
+L01105,Saxony,Commercial,Timber,1,Yes,1983.0,1279000.0
+L01106,Baden-Wuerttemberg,Residential,Masonry,3,No,1932.0,734000.0
+L01107,Hamburg,Residential,Masonry,3,Yes,1942.0,424000.0
+L01108,North Rhine-Westphalia,Residential,Masonry,5,No,1943.0,547000.0
+L01109,Lower Saxony,Residential,Masonry,5,Yes,1913.0,440000.0
+L01110,Hesse,Residential,Masonry,5,No,1897.0,487000.0
+L01111,Baden-Wuerttemberg,Commercial,Timber,4,No,1885.0,1825000.0
+L01112,Bavaria,Commercial,Reinforced concrete,2,Yes,1882.0,914000.0
+L01113,Rhineland-Palatinate,Residential,Steel,2,Yes,1976.0,354000.0
+L01114,Baden-Wuerttemberg,Commercial,Reinforced concrete,12,No,1976.0,3915000.0
+L01115,Baden-Wuerttemberg,Commercial,Steel,9,Yes,1931.0,3762000.0
+L01116,Baden-Wuerttemberg,Residential,Reinforced concrete,3,No,1951.0,237000.0
+L01117,Saxony,Residential,,1,No,1882.0,279000.0
+L01118,Baden-Wuerttemberg,Residential,Steel,1,No,1944.0,519000.0
+L01119,Baden-Wuerttemberg,,Timber,5,Yes,2013.0,493000.0
+L01120,Baden-Wuerttemberg,Commercial,Masonry,11,No,1969.0,840000.0
+L01121,Saxony,Commercial,Masonry,12,No,1919.0,2575000.0
+L01122,Bavaria,Residential,Reinforced concrete,1,Yes,1901.0,143000.0
+L01123,North Rhine-Westphalia,Industrial,Reinforced concrete,4,Yes,1923.0,3881000.0
+L01124,Bavaria,Residential,,3,Yes,2007.0,983000.0
+L01125,North Rhine-Westphalia,Residential,Steel,5,Yes,1944.0,674000.0
+L01126,Hamburg,Residential,Reinforced concrete,1,Yes,1890.0,595000.0
+L01127,Bavaria,Residential,Masonry,3,No,1890.0,402000.0
+L01128,Lower Saxony,,Reinforced concrete,3,No,1970.0,16613000.0
+L01129,Saxony,Commercial,Timber,8,Yes,2004.0,628000.0
+L01130,Lower Saxony,Residential,Masonry,1,Yes,1901.0,512000.0
+L01131,Hesse,Commercial,Reinforced concrete,3,Yes,1897.0,979000.0
+L01132,North Rhine-Westphalia,Industrial,Masonry,10,No,2007.0,2027000.0
+L01133,North Rhine-Westphalia,Residential,Reinforced concrete,3,Yes,2022.0,226000.0
+L01134,Hesse,Commercial,Masonry,12,Yes,2021.0,1984000.0
+L01135,Bavaria,Industrial,Masonry,5,Yes,1964.0,2890000.0
+L01136,Saxony,Residential,Masonry,3,No,1933.0,315000.0
+L01137,North Rhine-Westphalia,Residential,Masonry,3,Yes,1979.0,312000.0
+L01138,Bavaria,Commercial,Masonry,12,Yes,1918.0,2340000.0
+L01139,Bavaria,Residential,Masonry,3,Yes,1973.0,564000.0
+L01140,Bavaria,Residential,Reinforced concrete,1,Yes,2012.0,462000.0
+L01141,Hamburg,Residential,,5,No,,290000.0
+L01142,Saxony,Commercial,Masonry,5,No,2022.0,1608000.0
+L01143,Bavaria,Commercial,Reinforced concrete,7,No,1990.0,1390000.0
+L01144,Rhineland-Palatinate,Residential,Masonry,4,Yes,1994.0,548000.0
+L01145,Baden-Wuerttemberg,Commercial,Reinforced concrete,12,No,1935.0,2557000.0
+L01146,Bavaria,Commercial,Reinforced concrete,10,Yes,1930.0,2940000.0
+L01147,Rhineland-Palatinate,Residential,Masonry,5,Yes,1947.0,308000.0
+L01148,Bavaria,Residential,Reinforced concrete,5,Yes,1910.0,236000.0
+L01149,Bavaria,Residential,Masonry,2,Yes,1993.0,351000.0
+L01150,Baden-Wuerttemberg,Commercial,,6,No,1985.0,1053000.0
+L01151,Baden-Wuerttemberg,Residential,Timber,5,No,1903.0,616000.0
+L01152,Lower Saxony,Commercial,Masonry,2,Yes,1989.0,3744000.0
+L01153,Hamburg,Commercial,Reinforced concrete,1,No,1881.0,2698000.0
+L01154,Baden-Wuerttemberg,Industrial,Masonry,9,No,1893.0,2946000.0
+L01155,Lower Saxony,Commercial,Reinforced concrete,10,Yes,1887.0,2655000.0
+L01156,Rhineland-Palatinate,Residential,Steel,4,Yes,1960.0,511000.0
+L01157,Saxony,Residential,Reinforced concrete,2,No,1990.0,716000.0
+L01158,Lower Saxony,Residential,Reinforced concrete,5,Yes,1947.0,182000.0
+L01159,Rhineland-Palatinate,Residential,Masonry,5,Yes,1956.0,318000.0
+L01160,Lower Saxony,Residential,Steel,2,Yes,1953.0,457000.0
+L01161,Hamburg,Residential,Masonry,1,Yes,1905.0,415000.0
+L01162,Bavaria,Residential,Masonry,4,No,1961.0,298000.0
+L01163,Bavaria,Residential,Masonry,2,Yes,1883.0,419000.0
+L01164,Baden-Wuerttemberg,Residential,,4,Yes,1960.0,194000.0
+L01165,Hamburg,Residential,Masonry,2,No,1945.0,304000.0
+L01166,Baden-Wuerttemberg,Industrial,Masonry,3,No,1960.0,2604000.0
+L01167,Bavaria,Residential,Reinforced concrete,4,Yes,1896.0,160000.0
+L01168,Bavaria,Industrial,Masonry,10,No,1965.0,11742000.0
+L01169,Hamburg,Residential,Reinforced concrete,1,Yes,1943.0,514000.0
+L01170,Lower Saxony,Residential,Reinforced concrete,3,Yes,1897.0,667000.0
+L01171,Baden-Wuerttemberg,Residential,Masonry,4,No,1988.0,1073000.0
+L01172,Rhineland-Palatinate,Residential,Masonry,1,No,1947.0,801000.0
+L01173,Rhineland-Palatinate,Commercial,Reinforced concrete,5,No,1999.0,1307000.0
+L01174,North Rhine-Westphalia,Residential,Masonry,1,No,1979.0,250000.0
+L01175,Baden-Wuerttemberg,Commercial,Masonry,5,Yes,1963.0,1213000.0
+L01176,Bavaria,Residential,,1,Yes,1973.0,577000.0
+L01177,Bavaria,Commercial,Reinforced concrete,9,No,1892.0,2412000.0
+L01178,Rhineland-Palatinate,Residential,Masonry,1,Yes,2000.0,299000.0
+L01179,Hesse,Residential,Masonry,2,No,1971.0,782000.0
+L01180,Rhineland-Palatinate,Residential,Reinforced concrete,3,Yes,1938.0,379000.0
+L01181,Hesse,,Reinforced concrete,1,No,1923.0,472000.0
+L01182,Rhineland-Palatinate,Commercial,Masonry,2,No,,2050000.0
+L01183,Bavaria,Residential,Masonry,5,No,1924.0,298000.0
+L01184,Baden-Wuerttemberg,Residential,Masonry,5,Yes,1889.0,584000.0
+L01185,Saxony,Residential,Timber,1,No,1899.0,372000.0
+L01186,Bavaria,Residential,,2,No,1932.0,175000.0
+L01187,Bavaria,Industrial,Timber,12,Yes,2001.0,4198000.0
+L01188,Bavaria,Commercial,Reinforced concrete,6,Yes,1970.0,1602000.0
+L01189,Baden-Wuerttemberg,Residential,Timber,3,No,1893.0,270000.0
+L01190,Hesse,Residential,Steel,5,No,1999.0,302000.0
+L01191,North Rhine-Westphalia,Residential,Reinforced concrete,5,Yes,1959.0,406000.0
+L01192,Bavaria,Residential,Masonry,1,No,1937.0,410000.0
+L01193,Baden-Wuerttemberg,Commercial,Masonry,12,Yes,1923.0,630000.0
+L01194,Hamburg,Residential,Reinforced concrete,3,No,1951.0,705000.0
+L01195,Baden-Wuerttemberg,Residential,,2,Yes,1968.0,652000.0
+L01196,Hamburg,Commercial,Masonry,9,No,1895.0,1813000.0
+L01197,Bavaria,Residential,Reinforced concrete,5,Yes,2014.0,483000.0
+L01198,Saxony,Residential,Masonry,5,No,1889.0,315000.0
+L01199,Hamburg,Residential,,3,No,1951.0,903000.0
+L01200,Hamburg,Residential,Masonry,4,Yes,1890.0,280000.0
+L01201,Bavaria,Residential,Masonry,3,No,1933.0,374000.0
+L01202,Bavaria,Residential,Timber,4,No,1912.0,551000.0
+L01203,Bavaria,Industrial,Reinforced concrete,11,Yes,1990.0,6257000.0
+L01204,Baden-Wuerttemberg,Commercial,Reinforced concrete,5,No,1892.0,2556000.0
+L01205,Saxony,Residential,Masonry,1,No,1881.0,302000.0
+L01206,Baden-Wuerttemberg,Commercial,Timber,5,Yes,1941.0,1030000.0
+L01207,Saxony,Residential,Masonry,5,No,1991.0,498000.0
+L01208,Saxony,Commercial,Masonry,11,No,1914.0,1762000.0
+L01209,Saxony,Residential,Masonry,4,No,1903.0,630000.0
+L01210,Bavaria,Commercial,Masonry,3,No,1895.0,657000.0
+L01211,Saxony,Industrial,Reinforced concrete,1,Yes,,2624000.0
+L01212,Bavaria,Industrial,Steel,8,No,1922.0,1068000.0
+L01213,Baden-Wuerttemberg,Residential,,4,No,1980.0,201000.0
+L01214,North Rhine-Westphalia,Residential,Masonry,4,Yes,1955.0,765000.0
+L01215,Baden-Wuerttemberg,Residential,Masonry,5,Yes,1919.0,561000.0
+L01216,Hamburg,Residential,Reinforced concrete,2,No,1940.0,325000.0
+L01217,Baden-Wuerttemberg,Residential,Masonry,1,No,1907.0,376000.0
+L01218,Rhineland-Palatinate,Residential,Reinforced concrete,5,Yes,2000.0,202000.0
+L01219,Hesse,Commercial,Masonry,7,No,1969.0,2573000.0
+L01220,Hesse,Residential,,5,No,1908.0,390000.0
+L01221,North Rhine-Westphalia,Residential,Reinforced concrete,4,No,1966.0,727000.0
+L01222,Lower Saxony,Commercial,Masonry,12,No,1884.0,2305000.0
+L01223,Hesse,Commercial,Masonry,6,No,1911.0,1098000.0
+L01224,Bavaria,Residential,Reinforced concrete,3,Yes,,408000.0
+L01225,North Rhine-Westphalia,Residential,Reinforced concrete,3,No,1975.0,448000.0
+L01226,Hamburg,Residential,Masonry,2,No,2008.0,580000.0
+L01227,Lower Saxony,Commercial,Masonry,7,No,1908.0,1078000.0
+L01228,Baden-Wuerttemberg,Residential,Reinforced concrete,5,Yes,1922.0,476000.0
+L01229,North Rhine-Westphalia,Commercial,Masonry,12,No,1932.0,1478000.0
+L01230,Bavaria,Residential,Reinforced concrete,1,Yes,1925.0,545000.0
+L01231,Hesse,Residential,,2,Yes,1999.0,383000.0
+L01232,Baden-Wuerttemberg,Industrial,Reinforced concrete,5,No,1964.0,12566000.0
+L01233,Bavaria,Residential,Steel,4,Yes,1983.0,485000.0
+L01234,Hesse,Commercial,Masonry,9,No,1890.0,2039000.0
+L01235,North Rhine-Westphalia,Residential,Steel,2,No,,345000.0
+L01236,Baden-Wuerttemberg,Residential,Timber,1,Yes,1963.0,775000.0
+L01237,Lower Saxony,Residential,Reinforced concrete,5,Yes,2013.0,412000.0
+L01238,Bavaria,Residential,Masonry,1,Yes,2015.0,436000.0
+L01239,Lower Saxony,Residential,Timber,3,No,2007.0,281000.0
+L01240,Bavaria,Residential,Reinforced concrete,4,No,1976.0,409000.0
+L01241,North Rhine-Westphalia,Commercial,Masonry,4,Yes,1880.0,1866000.0
+L01242,Lower Saxony,Commercial,Masonry,8,Yes,1930.0,2208000.0
+L01243,North Rhine-Westphalia,Commercial,Masonry,5,Yes,1989.0,745000.0
+L01244,Bavaria,Residential,Masonry,3,No,1907.0,293000.0
+L01245,Hesse,Industrial,Masonry,1,No,1998.0,2310000.0
+L01246,North Rhine-Westphalia,Commercial,Masonry,5,No,1948.0,1583000.0
+L01247,North Rhine-Westphalia,Residential,Reinforced concrete,2,Yes,,375000.0
+L01248,North Rhine-Westphalia,Residential,Reinforced concrete,1,No,1971.0,319000.0
+L01249,Rhineland-Palatinate,Residential,Masonry,3,Yes,1934.0,368000.0
+L01250,Bavaria,Commercial,Reinforced concrete,7,No,1881.0,1826000.0
+L01251,Lower Saxony,Residential,Masonry,3,Yes,1988.0,517000.0
+L01252,North Rhine-Westphalia,Residential,Masonry,1,Yes,1979.0,1216000.0
+L01253,Baden-Wuerttemberg,Commercial,Masonry,6,Yes,1947.0,3006000.0
+L01254,Bavaria,Residential,Masonry,1,Yes,1924.0,681000.0
+L01255,Baden-Wuerttemberg,Residential,Masonry,5,No,1960.0,417000.0
+L01256,Bavaria,Commercial,,6,No,1893.0,2025000.0
+L01257,Lower Saxony,,Masonry,1,Yes,1938.0,508000.0
+L01258,Bavaria,Residential,Reinforced concrete,2,No,2004.0,340000.0
+L01259,North Rhine-Westphalia,Residential,Timber,4,No,1958.0,489000.0
+L01260,Bavaria,Residential,Steel,5,No,1924.0,854000.0
+L01261,North Rhine-Westphalia,Industrial,Masonry,3,Yes,1926.0,3172000.0
+L01262,Hamburg,Commercial,Reinforced concrete,3,No,1955.0,3236000.0
+L01263,North Rhine-Westphalia,Residential,Masonry,5,Yes,1990.0,827000.0
+L01264,North Rhine-Westphalia,Residential,Reinforced concrete,1,No,1935.0,405000.0
+L01265,Bavaria,Residential,Masonry,5,Yes,2017.0,225000.0
+L01266,Saxony,Residential,Masonry,5,Yes,2022.0,301000.0
+L01267,Hamburg,Commercial,Steel,8,Yes,1960.0,1322000.0
+L01268,Bavaria,Residential,Masonry,1,Yes,1987.0,372000.0
+L01269,Baden-Wuerttemberg,Commercial,Reinforced concrete,7,No,1894.0,2828000.0
+L01270,Bavaria,Residential,Reinforced concrete,1,Yes,1907.0,330000.0
+L01271,Bavaria,Residential,Reinforced concrete,4,No,1894.0,404000.0
+L01272,Bavaria,Residential,Timber,1,Yes,1888.0,255000.0
+L01273,Rhineland-Palatinate,Residential,Masonry,4,No,1917.0,366000.0
+L01274,Rhineland-Palatinate,Residential,Masonry,5,No,1962.0,575000.0
+L01275,North Rhine-Westphalia,Industrial,Masonry,12,No,1907.0,4478000.0
+L01276,Rhineland-Palatinate,Commercial,Reinforced concrete,7,Yes,1971.0,771000.0
+L01277,Saxony,Residential,Reinforced concrete,3,Yes,1881.0,224000.0
+L01278,Baden-Wuerttemberg,Residential,Masonry,1,No,1988.0,543000.0
+L01279,Baden-Wuerttemberg,Residential,Masonry,1,Yes,1951.0,323000.0
+L01280,Saxony,Residential,,4,Yes,1966.0,214000.0
+L01281,Bavaria,Industrial,,12,No,1967.0,5011000.0
+L01282,Bavaria,Residential,Masonry,4,Yes,1970.0,635000.0
+L01283,Baden-Wuerttemberg,Commercial,Masonry,3,No,1934.0,1644000.0
+L01284,Lower Saxony,Residential,Timber,2,Yes,1992.0,429000.0
+L01285,Bavaria,Commercial,Timber,12,No,1951.0,1088000.0
+L01286,Baden-Wuerttemberg,Residential,Reinforced concrete,1,Yes,1894.0,1028000.0
+L01287,Bavaria,Commercial,Reinforced concrete,3,No,1924.0,1280000.0
+L01288,Rhineland-Palatinate,Residential,Masonry,2,No,1887.0,413000.0
+L01289,Hesse,Commercial,Reinforced concrete,1,Yes,1904.0,546000.0
+L01290,Saxony,Residential,Masonry,4,No,2017.0,767000.0
+L01291,North Rhine-Westphalia,Residential,,5,No,1960.0,310000.0
+L01292,Bavaria,Residential,Reinforced concrete,4,Yes,1989.0,618000.0
+L01293,North Rhine-Westphalia,Residential,Timber,2,Yes,1985.0,580000.0
+L01294,Baden-Wuerttemberg,Residential,Timber,4,Yes,1897.0,386000.0
+L01295,Bavaria,Residential,Masonry,1,Yes,1975.0,501000.0
+L01296,Baden-Wuerttemberg,Residential,Reinforced concrete,2,No,1984.0,0.0
+L01297,Baden-Wuerttemberg,Residential,Steel,5,Yes,1942.0,645000.0
+L01298,Hesse,Commercial,Timber,1,Yes,1906.0,2738000.0
+L01299,North Rhine-Westphalia,Commercial,Masonry,4,No,1881.0,3439000.0
+L01300,North Rhine-Westphalia,Industrial,Masonry,6,Yes,1883.0,5007000.0
+L01301,Baden-Wuerttemberg,Commercial,Masonry,11,Yes,1935.0,984000.0
+L01302,Hamburg,Industrial,Masonry,3,No,1947.0,4415000.0
+L01303,Baden-Wuerttemberg,Industrial,Masonry,1,No,1925.0,1337000.0
+L01304,Baden-Wuerttemberg,Industrial,Masonry,5,Yes,1921.0,3893000.0
+L01305,Rhineland-Palatinate,Industrial,Reinforced concrete,3,No,1964.0,4643000.0
+L01306,Bavaria,Industrial,Masonry,5,No,2017.0,1626000.0
+L01307,Hamburg,Residential,Masonry,1,No,2015.0,294000.0
+L01308,Baden-Wuerttemberg,Residential,Masonry,5,No,1882.0,511000.0
+L01309,Lower Saxony,Industrial,Masonry,8,Yes,1909.0,5189000.0
+L01310,Rhineland-Palatinate,Residential,Steel,5,No,1936.0,1127000.0
+L01311,Rhineland-Palatinate,Commercial,Masonry,6,Yes,1915.0,910000.0
+L01312,Rhineland-Palatinate,Industrial,Masonry,12,Yes,1892.0,3624000.0
+L01313,Rhineland-Palatinate,Residential,Timber,1,Yes,1974.0,856000.0
+L01314,Saxony,Residential,,0,Yes,1913.0,363000.0
+L01315,Baden-Wuerttemberg,Commercial,Masonry,11,Yes,1967.0,1067000.0
+L01316,Baden-Wuerttemberg,Commercial,Timber,3,No,1885.0,5545000.0
+L01317,North Rhine-Westphalia,Residential,Timber,1,Yes,1930.0,253000.0
+L01318,Rhineland-Palatinate,Commercial,Masonry,6,No,1896.0,601000.0
+L01319,Hesse,Commercial,Steel,1,Yes,1963.0,811000.0
+L01320,Baden-Wuerttemberg,Industrial,Masonry,11,Yes,2011.0,1173000.0
+L01321,North Rhine-Westphalia,Residential,Timber,5,Yes,1974.0,764000.0
+L01322,Baden-Wuerttemberg,Industrial,Timber,6,No,1921.0,11459000.0
+L01323,North Rhine-Westphalia,Residential,Masonry,5,No,1912.0,627000.0
+L01324,Baden-Wuerttemberg,Commercial,Masonry,7,Yes,2010.0,2701000.0
+L01325,Saxony,Industrial,Masonry,10,Yes,1981.0,3631000.0
+L01326,Baden-Wuerttemberg,Residential,Masonry,5,No,1924.0,286000.0
+L01327,Hamburg,Residential,Masonry,5,No,1988.0,343000.0
+L01328,Bavaria,Industrial,Masonry,2,Yes,1953.0,5531000.0
+L01329,North Rhine-Westphalia,Residential,Masonry,4,No,1881.0,549000.0
+L01330,Bavaria,Residential,Masonry,1,Yes,1922.0,853000.0
+L01331,Hamburg,Industrial,Timber,3,Yes,1987.0,2660000.0
+L01332,Hamburg,Commercial,Masonry,12,Yes,2012.0,1363000.0
+L01333,North Rhine-Westphalia,Industrial,Masonry,6,No,1951.0,1442000.0
+L01334,North Rhine-Westphalia,Residential,Masonry,4,No,2022.0,338000.0
+L01335,Bavaria,Residential,Reinforced concrete,4,Yes,2024.0,446000.0
+L01336,Hamburg,Residential,Reinforced concrete,2,Yes,1894.0,587000.0
+L01337,Hesse,Residential,Masonry,2,Yes,1962.0,497000.0
+L01338,Rhineland-Palatinate,Residential,Masonry,4,No,2008.0,552000.0
+L01339,Bavaria,Residential,Reinforced concrete,2,Yes,1909.0,909000.0
+L01340,Baden-Wuerttemberg,Residential,Reinforced concrete,1,No,1939.0,397000.0
+L01341,North Rhine-Westphalia,Residential,Masonry,3,No,1960.0,425000.0
+L01342,Baden-Wuerttemberg,Residential,Masonry,2,Yes,1915.0,138000.0
+L01343,Bavaria,Residential,Reinforced concrete,4,No,1901.0,385000.0
+L01344,North Rhine-Westphalia,Residential,Masonry,2,Yes,1957.0,269000.0
+L01345,Bavaria,Commercial,Reinforced concrete,2,Yes,1999.0,2457000.0
+L01346,Lower Saxony,Residential,Reinforced concrete,2,Yes,1914.0,897000.0
+L01347,Bavaria,Residential,,4,Yes,1971.0,581000.0
+L01348,North Rhine-Westphalia,Residential,Reinforced concrete,3,Yes,1896.0,227000.0
+L01349,Saxony,Residential,Timber,3,No,2018.0,322000.0
+L01350,Hesse,Residential,Masonry,3,Yes,,566000.0
+L01351,North Rhine-Westphalia,Residential,Timber,1,Yes,1961.0,182000.0
+L01352,Saxony,Residential,Masonry,4,Yes,1897.0,253000.0
+L01353,Baden-Wuerttemberg,Residential,Masonry,3,Yes,1970.0,420000.0
+L01354,North Rhine-Westphalia,Residential,Reinforced concrete,2,Yes,1902.0,349000.0
+L01355,Lower Saxony,Residential,Timber,5,No,1946.0,510000.0
+L01356,North Rhine-Westphalia,Commercial,Reinforced concrete,12,No,1981.0,3490000.0
+L01357,Saxony,Residential,Steel,2,Yes,1902.0,1336000.0
+L01358,Lower Saxony,Residential,Masonry,5,Yes,1886.0,280000.0
+L01359,Bavaria,Commercial,Masonry,6,Yes,1932.0,405000.0
+L01360,North Rhine-Westphalia,,Reinforced concrete,11,Yes,1978.0,1972000.0
+L01361,Rhineland-Palatinate,Commercial,Masonry,2,Yes,,785000.0
+L01362,Lower Saxony,Residential,Masonry,1,Yes,1892.0,230000.0
+L01363,Rhineland-Palatinate,Residential,Timber,1,No,2010.0,327000.0
+L01364,Baden-Wuerttemberg,Commercial,,6,No,1924.0,905000.0
+L01365,North Rhine-Westphalia,Residential,Masonry,3,Yes,1996.0,744000.0
+L01366,Hesse,Industrial,Masonry,2,Yes,1940.0,1966000.0
+L01367,North Rhine-Westphalia,Residential,Masonry,3,Yes,1961.0,573000.0
+L01368,Lower Saxony,Residential,Timber,4,No,2010.0,194000.0
+L01369,North Rhine-Westphalia,Industrial,Steel,10,Yes,1923.0,7171000.0
+L01370,Bavaria,Residential,Reinforced concrete,1,Yes,1911.0,291000.0
+L01371,Hesse,Industrial,Masonry,12,Yes,1881.0,3871000.0
+L01372,North Rhine-Westphalia,,Masonry,12,No,2014.0,480000.0
+L01373,Saxony,Residential,Masonry,1,Yes,1961.0,480000.0
+L01374,Bavaria,Residential,Masonry,2,Yes,2002.0,338000.0
+L01375,Saxony,Residential,Steel,2,No,1955.0,271000.0
+L01376,Bavaria,Commercial,Masonry,11,Yes,1947.0,943000.0
+L01377,Hesse,Residential,Masonry,3,No,1984.0,812000.0
+L01378,North Rhine-Westphalia,Commercial,Masonry,4,Yes,1951.0,1263000.0
+L01379,North Rhine-Westphalia,Residential,Reinforced concrete,4,Yes,1930.0,325000.0
+L01380,North Rhine-Westphalia,Residential,Masonry,4,No,1923.0,307000.0
+L01381,Saxony,Residential,Masonry,3,Yes,1963.0,392000.0
+L01382,Bavaria,Commercial,Masonry,4,No,1917.0,1222000.0
+L01383,Hesse,Industrial,Masonry,6,No,2013.0,940000.0
+L01384,North Rhine-Westphalia,Residential,Reinforced concrete,2,Yes,1891.0,356000.0
+L01385,Rhineland-Palatinate,Residential,Masonry,2,Yes,1923.0,443000.0
+L01386,North Rhine-Westphalia,Commercial,Steel,9,Yes,1885.0,5925000.0
+L01387,Bavaria,Residential,Timber,4,Yes,1925.0,337000.0
+L01388,Baden-Wuerttemberg,Commercial,Masonry,11,Yes,1932.0,1580000.0
+L01389,Hesse,Commercial,Reinforced concrete,12,Yes,1914.0,765000.0
+L01390,Bavaria,Residential,Masonry,3,Yes,2002.0,245000.0
+L01391,Baden-Wuerttemberg,Residential,Masonry,5,No,1920.0,514000.0
+L01392,North Rhine-Westphalia,Commercial,Masonry,7,No,1909.0,2934000.0
+L01393,North Rhine-Westphalia,Residential,Reinforced concrete,1,Yes,1922.0,598000.0
+L01394,Hamburg,Residential,Masonry,4,No,1989.0,636000.0
+L01395,Bavaria,Commercial,Timber,3,Yes,1964.0,1137000.0
+L01396,Lower Saxony,Commercial,Reinforced concrete,11,Yes,1886.0,1500000.0
+L01397,North Rhine-Westphalia,Residential,Steel,2,No,1957.0,407000.0
+L01398,Saxony,Commercial,Steel,7,No,1960.0,1411000.0
+L01399,Lower Saxony,Residential,Masonry,1,Yes,1895.0,388000.0
+L01400,Bavaria,Commercial,Timber,4,No,1967.0,491000.0
+L01401,North Rhine-Westphalia,Commercial,Reinforced concrete,12,No,1958.0,1939000.0
+L01402,Saxony,Commercial,Masonry,2,No,1974.0,1771000.0
+L01403,Bavaria,Commercial,Reinforced concrete,4,No,2001.0,1205000.0
+L01404,Bavaria,Residential,Masonry,1,Yes,1933.0,369000.0
+L01405,Lower Saxony,Residential,Masonry,4,No,1890.0,319000.0
+L01406,Hamburg,Residential,Reinforced concrete,4,Yes,1970.0,215000.0
+L01407,Baden-Wuerttemberg,Residential,Reinforced concrete,5,Yes,1967.0,321000.0
+L01408,Hesse,Residential,,4,No,1916.0,412000.0
+L01409,North Rhine-Westphalia,Residential,Reinforced concrete,2,No,1949.0,613000.0
+L01410,Lower Saxony,Residential,Masonry,4,Yes,1983.0,318000.0
+L01411,Lower Saxony,Residential,Reinforced concrete,1,Yes,1952.0,962000.0
+L01412,Baden-Wuerttemberg,Commercial,Masonry,7,No,1962.0,1787000.0
+L01413,Bavaria,Residential,Masonry,1,Yes,1965.0,286000.0
+L01414,North Rhine-Westphalia,Residential,Timber,1,Yes,1941.0,269000.0
+L01415,Lower Saxony,Residential,Steel,5,Yes,1972.0,231000.0
+L01416,North Rhine-Westphalia,Residential,Masonry,4,Yes,1951.0,412000.0
+L01417,Baden-Wuerttemberg,Residential,Masonry,1,Yes,2000.0,370000.0
+L01418,Saxony,Residential,Masonry,3,Yes,2013.0,581000.0
+L01419,Rhineland-Palatinate,Commercial,Masonry,2,Yes,1902.0,1381000.0
+L01420,North Rhine-Westphalia,Residential,Reinforced concrete,3,Yes,1927.0,443000.0
+L01421,Baden-Wuerttemberg,Residential,Masonry,3,No,2012.0,391000.0
+L01422,Saxony,Residential,Steel,5,Yes,1929.0,344000.0
+L01423,Hamburg,Commercial,Reinforced concrete,7,Yes,1973.0,2822000.0
+L01424,Saxony,Commercial,Steel,5,No,1927.0,935000.0
+L01425,Baden-Wuerttemberg,Residential,,5,No,1897.0,356000.0
+L01426,Baden-Wuerttemberg,Industrial,Reinforced concrete,2,No,1885.0,10557000.0
+L01427,Saxony,Commercial,Masonry,1,Yes,1975.0,1766000.0
+L01428,North Rhine-Westphalia,Industrial,Reinforced concrete,2,Yes,1888.0,3877000.0
+L01429,Hesse,Commercial,Masonry,4,No,1984.0,918000.0
+L01430,Bavaria,Commercial,Reinforced concrete,9,No,1883.0,3344000.0
+L01431,Baden-Wuerttemberg,Residential,Masonry,1,No,1966.0,365000.0
+L01432,North Rhine-Westphalia,Commercial,Masonry,3,Yes,1971.0,901000.0
+L01433,Lower Saxony,Commercial,Masonry,8,No,1997.0,1297000.0
+L01434,Baden-Wuerttemberg,Residential,Masonry,5,No,1921.0,568000.0
+L01435,Baden-Wuerttemberg,Residential,Steel,4,No,1899.0,230000.0
+L01436,North Rhine-Westphalia,Residential,Masonry,2,Yes,1943.0,305000.0
+L01437,Bavaria,Residential,Masonry,2,Yes,1963.0,505000.0
+L01438,Lower Saxony,Residential,Masonry,4,No,2006.0,344000.0
+L01439,Saxony,Residential,Reinforced concrete,1,Yes,1889.0,401000.0
+L01440,Rhineland-Palatinate,Residential,Steel,3,Yes,1938.0,1194000.0
+L01441,Bavaria,Residential,Masonry,5,Yes,1911.0,248000.0
+L01442,Rhineland-Palatinate,Residential,Masonry,3,Yes,1996.0,262000.0
+L01443,North Rhine-Westphalia,Residential,Masonry,4,No,1964.0,308000.0
+L01444,North Rhine-Westphalia,Industrial,Steel,5,No,1947.0,2141000.0
+L01445,Bavaria,Commercial,Masonry,7,Yes,2006.0,3257000.0
+L01446,North Rhine-Westphalia,Residential,,4,Yes,1940.0,314000.0
+L01447,Saxony,Industrial,Masonry,12,Yes,1909.0,2359000.0
+L01448,Bavaria,Residential,Reinforced concrete,4,Yes,1921.0,296000.0
+L01449,North Rhine-Westphalia,Industrial,Masonry,2,Yes,1997.0,3117000.0
+L01450,Saxony,Commercial,Timber,7,Yes,1999.0,1596000.0
+L01451,Baden-Wuerttemberg,Residential,Reinforced concrete,1,Yes,1938.0,341000.0
+L01452,Baden-Wuerttemberg,Commercial,Reinforced concrete,3,Yes,1934.0,821000.0
+L01453,Lower Saxony,Residential,Masonry,5,No,1972.0,596000.0
+L01454,Hamburg,Residential,Reinforced concrete,4,Yes,1984.0,356000.0
+L01455,Bavaria,Residential,Steel,2,Yes,1903.0,458000.0
+L01456,Lower Saxony,Industrial,Timber,3,Yes,1892.0,901000.0
+L01457,Bavaria,Residential,Masonry,2,No,1947.0,443000.0
+L01458,Bavaria,Commercial,Masonry,10,Yes,1909.0,1200000.0
+L01459,Bavaria,Residential,Reinforced concrete,5,Yes,1923.0,395000.0
+L01460,North Rhine-Westphalia,Residential,Masonry,3,Yes,2015.0,453000.0
+L01461,Lower Saxony,Residential,Masonry,1,Yes,1947.0,291000.0
+L01462,North Rhine-Westphalia,Residential,Masonry,3,No,2024.0,1213000.0
+L01463,Hamburg,Commercial,Masonry,6,No,1923.0,1137000.0
+L01464,Hesse,Residential,Reinforced concrete,1,Yes,1944.0,553000.0
+L01465,Hamburg,Commercial,Masonry,4,No,1975.0,329000.0
+L01466,Bavaria,Residential,Masonry,3,No,2013.0,363000.0
+L01467,North Rhine-Westphalia,Residential,Masonry,4,Yes,1988.0,368000.0
+L01468,Rhineland-Palatinate,Residential,Reinforced concrete,2,Yes,1965.0,606000.0
+L01469,Bavaria,Industrial,Masonry,12,No,2002.0,2834000.0
+L01470,Saxony,Residential,Masonry,1,Yes,2012.0,220000.0
+L01471,Bavaria,Residential,Timber,3,No,1915.0,1155000.0
+L01472,Bavaria,Residential,Reinforced concrete,3,Yes,1999.0,526000.0
+L01473,Bavaria,Residential,Masonry,2,Yes,1961.0,276000.0
+L01474,Lower Saxony,Residential,Masonry,1,No,2021.0,765000.0
+L01475,Bavaria,Residential,Steel,5,Yes,1952.0,598000.0
+L01476,North Rhine-Westphalia,Residential,Masonry,2,Yes,1958.0,329000.0
+L01477,Saxony,Industrial,Timber,6,Yes,1895.0,1703000.0
+L01478,North Rhine-Westphalia,Commercial,Masonry,7,Yes,2016.0,894000.0
+L01479,Baden-Wuerttemberg,Commercial,Reinforced concrete,11,No,1915.0,1661000.0
+L01480,North Rhine-Westphalia,Residential,Masonry,4,Yes,1926.0,354000.0
+L01481,Bavaria,Residential,Masonry,5,Yes,1990.0,276000.0
+L01482,North Rhine-Westphalia,Residential,Masonry,1,No,2003.0,648000.0
+L01483,North Rhine-Westphalia,Commercial,Reinforced concrete,6,Yes,1965.0,768000.0
+L01484,North Rhine-Westphalia,Residential,Steel,5,No,1963.0,1398000.0
+L01485,Hamburg,Residential,Masonry,4,Yes,1887.0,846000.0
+L01486,Hamburg,Residential,Masonry,3,No,2003.0,516000.0
+L01487,Bavaria,Residential,Reinforced concrete,3,No,1935.0,652000.0
+L01488,North Rhine-Westphalia,Industrial,Reinforced concrete,11,Yes,1977.0,4469000.0
+L01489,North Rhine-Westphalia,Residential,Reinforced concrete,5,No,1997.0,521000.0
+L01490,North Rhine-Westphalia,Residential,Masonry,4,Yes,1923.0,531000.0
+L01491,Bavaria,Commercial,Timber,7,Yes,1966.0,3326000.0
+L01492,Saxony,Residential,Timber,1,Yes,1986.0,351000.0
+L01493,Rhineland-Palatinate,Commercial,Reinforced concrete,11,Yes,1954.0,1740000.0
+L01494,Hamburg,Commercial,Masonry,9,No,1944.0,1002000.0
+L01495,Baden-Wuerttemberg,Residential,Reinforced concrete,3,Yes,1898.0,267000.0
+L01496,Baden-Wuerttemberg,Residential,Masonry,2,Yes,1880.0,298000.0
+L01497,Saxony,Residential,Steel,4,Yes,2011.0,628000.0
+L01498,Bavaria,Residential,Reinforced concrete,3,No,2019.0,849000.0
+L01499,Hesse,Residential,Masonry,3,Yes,2002.0,312000.0
+L01500,Saxony,Commercial,Masonry,3,Yes,2020.0,3030000.0
+L01501,Bavaria,Residential,Masonry,4,No,1939.0,528000.0
+L01502,Baden-Wuerttemberg,Residential,Steel,5,Yes,1885.0,432000.0
+L01503,Bavaria,Residential,Reinforced concrete,3,Yes,1943.0,627000.0
+L01504,Hesse,Commercial,Reinforced concrete,12,Yes,1885.0,1547000.0
+L01505,North Rhine-Westphalia,Commercial,Reinforced concrete,9,Yes,1963.0,808000.0
+L01506,Baden-Wuerttemberg,Residential,Masonry,3,No,1900.0,228000.0
+L01507,North Rhine-Westphalia,Commercial,Reinforced concrete,1,No,1994.0,1375000.0
+L01508,Baden-Wuerttemberg,Residential,Masonry,4,Yes,1974.0,939000.0
+L01509,Hamburg,Commercial,Masonry,4,Yes,1965.0,516000.0
+L01510,North Rhine-Westphalia,Residential,,3,No,1931.0,217000.0
+L01511,Lower Saxony,Residential,Reinforced concrete,5,No,1972.0,274000.0
+L01512,North Rhine-Westphalia,Industrial,,6,Yes,1947.0,760000.0
+L01513,Saxony,Commercial,Steel,5,No,2010.0,2081000.0
+L01514,Bavaria,Residential,Masonry,1,Yes,1897.0,452000.0
+L01515,Hamburg,Residential,Reinforced concrete,3,Yes,1992.0,702000.0
+L01516,Bavaria,,Masonry,4,No,1923.0,437000.0
+L01517,Saxony,Residential,Reinforced concrete,5,Yes,1924.0,239000.0
+L01518,Saxony,Residential,Reinforced concrete,1,No,2021.0,553000.0
+L01519,Baden-Wuerttemberg,Residential,Masonry,5,Yes,2014.0,157000.0
+L01520,Baden-Wuerttemberg,Residential,Masonry,3,Yes,1943.0,231000.0
+L01521,Rhineland-Palatinate,Residential,Masonry,2,Yes,1993.0,193000.0
+L01522,Saxony,Residential,Reinforced concrete,2,No,1990.0,201000.0
+L01523,North Rhine-Westphalia,Commercial,Timber,9,No,2015.0,1720000.0
+L01524,Rhineland-Palatinate,Commercial,Masonry,7,No,1968.0,2734000.0
+L01525,Hamburg,Commercial,Masonry,7,No,1986.0,1659000.0
+L01526,Baden-Wuerttemberg,Commercial,Reinforced concrete,5,Yes,2017.0,1844000.0
+L01527,Lower Saxony,Residential,Masonry,2,Yes,1883.0,373000.0
+L01528,Hesse,Commercial,Reinforced concrete,3,Yes,1894.0,2699000.0
+L01529,Hamburg,Commercial,Steel,8,Yes,1900.0,932000.0
+L01530,North Rhine-Westphalia,Industrial,Reinforced concrete,2,Yes,1889.0,8766000.0
+L01531,Lower Saxony,Residential,Timber,4,Yes,1936.0,391000.0
+L01532,Bavaria,Commercial,Masonry,4,Yes,1995.0,1203000.0
+L01533,North Rhine-Westphalia,Commercial,Reinforced concrete,12,No,2002.0,1777000.0
+L01534,Bavaria,Residential,Reinforced concrete,2,Yes,1906.0,490000.0
+L01535,Hesse,Residential,Reinforced concrete,1,Yes,1963.0,382000.0
+L01536,Lower Saxony,Residential,Masonry,4,Yes,1900.0,376000.0
+L01537,Bavaria,Residential,Masonry,4,No,2020.0,374000.0
+L01538,North Rhine-Westphalia,Residential,Reinforced concrete,4,Yes,1949.0,298000.0
+L01539,Baden-Wuerttemberg,Residential,,1,Yes,1983.0,323000.0
+L01540,Lower Saxony,Residential,,4,No,1953.0,374000.0
+L01541,Hesse,Residential,Reinforced concrete,3,No,2003.0,321000.0
+L01542,North Rhine-Westphalia,Residential,Steel,3,No,1921.0,343000.0
+L01543,North Rhine-Westphalia,Residential,Steel,2,No,1958.0,328000.0
+L01544,North Rhine-Westphalia,Commercial,Reinforced concrete,3,Yes,1976.0,1763000.0
+L01545,Hamburg,Residential,Timber,3,Yes,2004.0,531000.0
+L01546,Saxony,Residential,Reinforced concrete,5,No,1994.0,293000.0
+L01547,North Rhine-Westphalia,Commercial,Reinforced concrete,5,No,1937.0,1166000.0
+L01548,Hesse,Industrial,Masonry,3,No,1887.0,3241000.0
+L01549,Bavaria,Residential,Reinforced concrete,1,Yes,2004.0,417000.0
+L01550,North Rhine-Westphalia,Residential,Masonry,5,Yes,1998.0,536000.0
+L01551,Hesse,,Masonry,4,No,1935.0,238000.0
+L01552,Saxony,Residential,Reinforced concrete,2,No,2001.0,203000.0
+L01553,Lower Saxony,Residential,Reinforced concrete,2,Yes,1961.0,383000.0
+L01554,Baden-Wuerttemberg,Commercial,Masonry,12,No,1979.0,2210000.0
+L01555,Baden-Wuerttemberg,Residential,Steel,4,Yes,1950.0,752000.0
+L01556,Baden-Wuerttemberg,Residential,Reinforced concrete,5,Yes,1980.0,489000.0
+L01557,Hamburg,Residential,Masonry,3,Yes,1983.0,296000.0
+L01558,North Rhine-Westphalia,Residential,Reinforced concrete,5,Yes,1906.0,223000.0
+L01559,Baden-Wuerttemberg,Commercial,Masonry,6,No,1909.0,2059000.0
+L01560,North Rhine-Westphalia,Residential,Reinforced concrete,1,Yes,2019.0,380000.0
+L01561,Hamburg,Residential,Masonry,3,Yes,1980.0,505000.0
+L01562,Saxony,Residential,,5,No,2021.0,427000.0
+L01563,Hesse,Residential,Masonry,3,Yes,2013.0,326000.0
+L01564,Saxony,Commercial,Reinforced concrete,4,No,1939.0,1271000.0
+L01565,North Rhine-Westphalia,Residential,Reinforced concrete,3,Yes,1883.0,185000.0
+L01566,Baden-Wuerttemberg,Residential,Masonry,1,No,1958.0,354000.0
+L01567,Saxony,Residential,Reinforced concrete,4,Yes,1913.0,253000.0
+L01568,Lower Saxony,Residential,Masonry,1,No,1994.0,358000.0
+L01569,Bavaria,Commercial,Masonry,7,No,1994.0,752000.0
+L01570,Bavaria,,Reinforced concrete,3,Yes,1993.0,516000.0
+L01571,Bavaria,Commercial,Reinforced concrete,5,No,1919.0,901000.0
+L01572,Rhineland-Palatinate,Industrial,Steel,7,No,1979.0,5989000.0
+L01573,North Rhine-Westphalia,Residential,Masonry,1,Yes,1969.0,423000.0
+L01574,North Rhine-Westphalia,Residential,Steel,1,No,1917.0,893000.0
+L01575,North Rhine-Westphalia,Commercial,Masonry,2,Yes,1945.0,4077000.0
+L01576,North Rhine-Westphalia,Residential,Masonry,5,Yes,1882.0,147000.0
+L01577,Saxony,Residential,Reinforced concrete,1,Yes,1977.0,201000.0
+L01578,Hamburg,Residential,Masonry,1,No,2010.0,743000.0
+L01579,North Rhine-Westphalia,Residential,Reinforced concrete,2,No,1893.0,213000.0
+L01580,Bavaria,Residential,Masonry,5,No,1920.0,456000.0
+L01581,North Rhine-Westphalia,Commercial,Steel,6,No,1896.0,421000.0
+L01582,Bavaria,Residential,Reinforced concrete,3,No,1913.0,265000.0
+L01583,Lower Saxony,Commercial,Masonry,9,Yes,1959.0,1973000.0
+L01584,Hesse,Commercial,Reinforced concrete,11,No,1949.0,997000.0
+L01585,North Rhine-Westphalia,Industrial,Masonry,10,No,1955.0,5437000.0
+L01586,Baden-Wuerttemberg,Residential,Reinforced concrete,5,No,1948.0,996000.0
+L01587,Hamburg,Residential,Timber,5,No,1967.0,204000.0
+L01588,Bavaria,Residential,Reinforced concrete,1,No,1992.0,501000.0
+L01589,Baden-Wuerttemberg,Residential,Masonry,3,No,2003.0,494000.0
+L01590,Hesse,Commercial,Masonry,3,No,1908.0,741000.0
+L01591,Hesse,Residential,Masonry,2,No,2001.0,215000.0
+L01592,Lower Saxony,Residential,Reinforced concrete,5,No,1997.0,696000.0
+L01593,Rhineland-Palatinate,Residential,Reinforced concrete,1,Yes,1995.0,407000.0
+L01594,North Rhine-Westphalia,Commercial,Masonry,1,No,1996.0,1954000.0
+L01595,North Rhine-Westphalia,Commercial,Masonry,2,No,1933.0,2628000.0
+L01596,Baden-Wuerttemberg,Commercial,Masonry,5,Yes,1917.0,1301000.0
+L01597,Lower Saxony,Commercial,Masonry,2,Yes,1934.0,2638000.0
+L01598,Saxony,Residential,Steel,4,Yes,1954.0,238000.0
+L01599,Hesse,Residential,Timber,2,Yes,2009.0,804000.0
+L01600,Rhineland-Palatinate,Residential,Masonry,4,Yes,2009.0,277000.0
+L01601,Baden-Wuerttemberg,Commercial,Reinforced concrete,9,No,1889.0,879000.0
+L01602,Baden-Wuerttemberg,Residential,Masonry,2,Yes,1948.0,372000.0
+L01603,Lower Saxony,Residential,Masonry,5,Yes,1969.0,300000.0
+L01604,North Rhine-Westphalia,Industrial,Reinforced concrete,4,Yes,1925.0,2678000.0
+L01605,Saxony,,Masonry,3,Yes,1994.0,483000.0
+L01606,North Rhine-Westphalia,Commercial,Masonry,10,Yes,1951.0,814000.0
+L01607,North Rhine-Westphalia,Residential,Reinforced concrete,4,Yes,2019.0,541000.0
+L01608,Lower Saxony,Commercial,Masonry,5,Yes,2002.0,2491000.0
+L01609,Hesse,Residential,,2,Yes,1903.0,375000.0
+L01610,Lower Saxony,Commercial,Reinforced concrete,5,Yes,1908.0,1027000.0
+L01611,Saxony,Industrial,Reinforced concrete,11,No,1892.0,6960000.0
+L01612,Saxony,Commercial,Steel,8,No,1966.0,2156000.0
+L01613,Lower Saxony,Residential,Masonry,4,Yes,1981.0,828000.0
+L01614,Baden-Wuerttemberg,Industrial,Steel,3,No,1994.0,5407000.0
+L01615,Baden-Wuerttemberg,,Masonry,6,No,1956.0,551000.0
+L01616,Bavaria,Commercial,Reinforced concrete,1,No,1983.0,600000.0
+L01617,Baden-Wuerttemberg,Residential,Masonry,5,Yes,1965.0,330000.0
+L01618,Hesse,Commercial,Steel,7,No,1882.0,947000.0
+L01619,Bavaria,Industrial,Masonry,8,Yes,1897.0,4950000.0
+L01620,Rhineland-Palatinate,Residential,Masonry,1,Yes,1907.0,526000.0
+L01621,Bavaria,Residential,Reinforced concrete,4,Yes,1888.0,448000.0
+L01622,Hesse,Industrial,Reinforced concrete,3,No,1960.0,7858000.0
+L01623,Hamburg,Residential,Timber,2,Yes,1990.0,572000.0
+L01624,North Rhine-Westphalia,Residential,Timber,4,Yes,1959.0,454000.0
+L01625,North Rhine-Westphalia,Industrial,Reinforced concrete,1,Yes,2006.0,4723000.0
+L01626,Saxony,Residential,Steel,4,Yes,1880.0,336000.0
+L01627,Bavaria,Residential,Masonry,1,No,,390000.0
+L01628,Bavaria,Residential,Masonry,1,Yes,1955.0,377000.0
+L01629,Saxony,Industrial,Masonry,3,No,1933.0,1426000.0
+L01630,Hesse,Industrial,Reinforced concrete,2,Yes,1927.0,941000.0
+L01631,Hamburg,Residential,Masonry,5,Yes,1901.0,325000.0
+L01632,Rhineland-Palatinate,Residential,Reinforced concrete,3,No,1919.0,613000.0
+L01633,North Rhine-Westphalia,Residential,Masonry,3,No,1992.0,1092000.0
+L01634,North Rhine-Westphalia,Residential,Timber,3,No,1881.0,137000.0
+L01635,Bavaria,Residential,Masonry,5,Yes,1992.0,635000.0
+L01636,Rhineland-Palatinate,Residential,Masonry,3,No,1967.0,317000.0
+L01637,Bavaria,Commercial,Masonry,4,Yes,1959.0,872000.0
+L01638,Hesse,Residential,Reinforced concrete,2,Yes,1891.0,279000.0
+L01639,Hamburg,Residential,Reinforced concrete,4,Yes,2024.0,441000.0
+L01640,North Rhine-Westphalia,Commercial,Reinforced concrete,2,No,1987.0,1314000.0
+L01641,Hamburg,Residential,Masonry,3,Yes,2008.0,1238000.0
+L01642,Hamburg,Residential,,3,No,1894.0,305000.0
+L01643,Lower Saxony,Residential,Masonry,4,No,1967.0,261000.0
+L01644,Lower Saxony,Residential,Masonry,2,Yes,1896.0,170000.0
+L01645,Hamburg,Residential,Reinforced concrete,4,Yes,1917.0,272000.0
+L01646,Baden-Wuerttemberg,Commercial,Timber,2,Yes,2012.0,1288000.0
+L01647,Lower Saxony,Residential,Masonry,2,No,1934.0,146000.0
+L01648,Hamburg,Residential,Masonry,4,Yes,1974.0,241000.0
+L01649,Hesse,,Steel,2,No,1953.0,368000.0
+L01650,North Rhine-Westphalia,Industrial,Steel,11,No,1953.0,7190000.0
+L01651,Lower Saxony,Residential,Masonry,2,No,1880.0,634000.0
+L01652,Rhineland-Palatinate,Industrial,Reinforced concrete,3,No,1961.0,7954000.0
+L01653,Bavaria,Commercial,Masonry,10,No,1980.0,4076000.0
+L01654,North Rhine-Westphalia,Industrial,Reinforced concrete,10,Yes,1925.0,18182000.0
+L01655,Baden-Wuerttemberg,Residential,,3,No,1881.0,273000.0
+L01656,Baden-Wuerttemberg,Residential,Reinforced concrete,1,Yes,1935.0,758000.0
+L01657,Rhineland-Palatinate,Residential,Masonry,4,Yes,1910.0,339000.0
+L01658,Rhineland-Palatinate,Industrial,Reinforced concrete,2,Yes,1984.0,1849000.0
+L01659,Bavaria,Residential,Reinforced concrete,1,Yes,1931.0,357000.0
+L01660,Bavaria,Residential,Timber,3,Yes,1931.0,469000.0
+L01661,Hesse,Residential,Masonry,5,No,1972.0,705000.0
+L01662,Baden-Wuerttemberg,Commercial,Reinforced concrete,7,No,1964.0,4008000.0
+L01663,Bavaria,Residential,Masonry,4,No,1912.0,613000.0
+L01664,Baden-Wuerttemberg,Residential,Masonry,3,Yes,1979.0,498000.0
+L01665,Hesse,,Masonry,5,No,1947.0,389000.0
+L01666,Lower Saxony,Residential,Masonry,1,Yes,1929.0,283000.0
+L01667,Bavaria,Residential,Reinforced concrete,4,Yes,1937.0,856000.0
+L01668,Bavaria,Residential,Steel,3,No,1972.0,365000.0
+L01669,Rhineland-Palatinate,Residential,Masonry,2,No,1909.0,584000.0
+L01670,Saxony,Residential,Masonry,4,Yes,1931.0,619000.0
+L01671,Saxony,Residential,Masonry,3,No,1965.0,220000.0
+L01672,Lower Saxony,Residential,Masonry,1,Yes,1881.0,498000.0
+L01673,Saxony,Commercial,Masonry,11,Yes,1997.0,1454000.0
+L01674,Bavaria,Residential,Steel,2,No,1905.0,213000.0
+L01675,Saxony,Commercial,Timber,8,Yes,1914.0,1022000.0
+L01676,Baden-Wuerttemberg,Residential,Masonry,2,Yes,2011.0,439000.0
+L01677,Saxony,Residential,Reinforced concrete,5,No,2014.0,798000.0
+L01678,Saxony,Residential,Masonry,5,No,1930.0,479000.0
+L01679,Bavaria,Residential,Reinforced concrete,4,Yes,1915.0,557000.0
+L01680,Bavaria,Residential,Masonry,2,No,1955.0,367000.0
+L01681,Lower Saxony,Commercial,Timber,1,Yes,1928.0,1748000.0
+L01682,Baden-Wuerttemberg,Residential,Reinforced concrete,1,No,1997.0,245000.0
+L01683,Lower Saxony,Industrial,Reinforced concrete,5,Yes,1937.0,8663000.0
+L01684,Lower Saxony,Residential,Reinforced concrete,5,Yes,1995.0,326000.0
+L01685,Hesse,Residential,Timber,1,No,1959.0,359000.0
+L01686,Rhineland-Palatinate,Residential,Reinforced concrete,5,No,1992.0,150000.0
+L01687,Bavaria,Commercial,Reinforced concrete,3,No,2008.0,3548000.0
+L01688,Baden-Wuerttemberg,Commercial,Masonry,7,No,1923.0,874000.0
+L01689,Baden-Wuerttemberg,Residential,Reinforced concrete,1,No,1948.0,745000.0
+L01690,North Rhine-Westphalia,,Masonry,1,Yes,1970.0,354000.0
+L01691,Hesse,Residential,Reinforced concrete,4,No,1890.0,663000.0
+L01692,Baden-Wuerttemberg,Residential,Masonry,3,Yes,,430000.0
+L01693,Saxony,Residential,Masonry,1,Yes,1940.0,248000.0
+L01694,North Rhine-Westphalia,Residential,Masonry,5,Yes,1967.0,583000.0
+L01695,Saxony,Commercial,Masonry,2,No,1952.0,1048000.0
+L01696,Rhineland-Palatinate,Residential,Steel,4,Yes,1934.0,492000.0
+L01697,Hamburg,Industrial,Reinforced concrete,10,Yes,,10592000.0
+L01698,Baden-Wuerttemberg,Residential,Masonry,5,Yes,1977.0,678000.0
+L01699,Rhineland-Palatinate,Residential,Steel,1,Yes,1881.0,741000.0
+L01700,Baden-Wuerttemberg,Commercial,Steel,6,No,1922.0,2027000.0
+L01701,Bavaria,Residential,Reinforced concrete,5,No,1902.0,224000.0
+L01702,Lower Saxony,Residential,Masonry,5,No,1964.0,196000.0
+L01703,Baden-Wuerttemberg,Residential,Masonry,3,No,1972.0,320000.0
+L01704,Bavaria,Residential,Steel,1,Yes,1983.0,307000.0
+L01705,Rhineland-Palatinate,Industrial,Reinforced concrete,10,No,1945.0,1042000.0
+L01706,Bavaria,Residential,Masonry,3,Yes,1956.0,628000.0
+L01707,Baden-Wuerttemberg,Residential,Masonry,3,No,1980.0,338000.0
+L01708,Baden-Wuerttemberg,Residential,Reinforced concrete,5,Yes,1994.0,388000.0
+L01709,North Rhine-Westphalia,Residential,Masonry,3,Yes,1947.0,193000.0
+L01710,Hamburg,Commercial,Reinforced concrete,3,No,1935.0,4227000.0
+L01711,Baden-Wuerttemberg,Residential,Steel,3,Yes,1972.0,415000.0
+L01712,North Rhine-Westphalia,Residential,Masonry,3,Yes,1963.0,395000.0
+L01713,Lower Saxony,Residential,Reinforced concrete,1,No,1965.0,610000.0
+L01714,Saxony,Residential,Timber,3,No,1940.0,390000.0
+L01715,Hesse,Residential,Reinforced concrete,1,Yes,1885.0,605000.0
+L01716,Bavaria,Industrial,Masonry,1,Yes,2019.0,6058000.0
+L01717,Bavaria,Commercial,Masonry,11,Yes,1904.0,2801000.0
+L01718,Saxony,Residential,Reinforced concrete,4,Yes,1907.0,260000.0
+L01719,Lower Saxony,Residential,Reinforced concrete,4,Yes,1983.0,543000.0
+L01720,Saxony,Residential,Reinforced concrete,1,No,1936.0,258000.0
+L01721,Lower Saxony,Commercial,Reinforced concrete,12,No,2020.0,1114000.0
+L01722,Rhineland-Palatinate,Commercial,Reinforced concrete,11,Yes,1981.0,2468000.0
+L01723,North Rhine-Westphalia,Commercial,Timber,7,Yes,1886.0,1579000.0
+L01724,Saxony,Residential,Masonry,4,Yes,1999.0,325000.0
+L01725,Baden-Wuerttemberg,Residential,Reinforced concrete,2,Yes,1968.0,538000.0
+L01726,Rhineland-Palatinate,Residential,Steel,4,Yes,1998.0,703000.0
+L01727,Rhineland-Palatinate,Residential,Masonry,3,Yes,2008.0,710000.0
+L01728,Saxony,Residential,Reinforced concrete,2,No,1914.0,730000.0
+L01729,Hamburg,Residential,Masonry,3,Yes,1888.0,301000.0
+L01730,Lower Saxony,Residential,Masonry,3,Yes,1981.0,397000.0
+L01731,Baden-Wuerttemberg,Residential,Masonry,1,No,1974.0,194000.0
+L01732,Hamburg,Residential,Timber,3,Yes,1884.0,342000.0
+L01733,Rhineland-Palatinate,Residential,Reinforced concrete,5,Yes,1906.0,204000.0
+L01734,Lower Saxony,Commercial,Reinforced concrete,6,Yes,1981.0,2866000.0
+L01735,Bavaria,Residential,Masonry,2,No,1931.0,435000.0
+L01736,Saxony,Residential,Masonry,2,Yes,1948.0,339000.0
+L01737,Bavaria,Residential,Masonry,4,Yes,1962.0,500000.0
+L01738,Baden-Wuerttemberg,Residential,Steel,5,Yes,1990.0,428000.0
+L01739,Hamburg,Residential,Masonry,4,Yes,,327000.0
+L01740,Lower Saxony,Residential,Reinforced concrete,3,Yes,1898.0,168000.0
+L01741,North Rhine-Westphalia,Industrial,Masonry,4,Yes,2009.0,5578000.0
+L01742,North Rhine-Westphalia,Commercial,Reinforced concrete,3,No,1933.0,2924000.0
+L01743,Saxony,Commercial,Timber,4,No,2023.0,808000.0
+L01744,Saxony,Commercial,Masonry,1,Yes,1990.0,1797000.0
+L01745,Lower Saxony,Residential,Reinforced concrete,3,No,1917.0,209000.0
+L01746,Saxony,Commercial,Masonry,8,No,1891.0,1544000.0
+L01747,Rhineland-Palatinate,Commercial,Steel,3,No,1956.0,2012000.0
+L01748,North Rhine-Westphalia,Commercial,Steel,1,No,1994.0,2007000.0
+L01749,Rhineland-Palatinate,Industrial,Masonry,2,Yes,1881.0,3839000.0
+L01750,Rhineland-Palatinate,Residential,Masonry,1,Yes,1916.0,692000.0
+L01751,Rhineland-Palatinate,Residential,Reinforced concrete,3,Yes,1975.0,1094000.0
+L01752,North Rhine-Westphalia,Industrial,Timber,12,No,2024.0,9475000.0
+L01753,North Rhine-Westphalia,Residential,Reinforced concrete,3,Yes,2004.0,422000.0
+L01754,Lower Saxony,Industrial,Timber,6,No,1996.0,2322000.0
+L01755,North Rhine-Westphalia,Residential,Timber,2,Yes,1882.0,342000.0
+L01756,Bavaria,Residential,Masonry,3,Yes,1990.0,489000.0
+L01757,Baden-Wuerttemberg,Commercial,Masonry,12,No,1996.0,625000.0
+L01758,Saxony,Residential,Masonry,5,No,1889.0,101000.0
+L01759,Lower Saxony,Residential,Masonry,5,Yes,1896.0,162000.0
+L01760,Lower Saxony,Residential,Masonry,2,Yes,1928.0,1223000.0
+L01761,Baden-Wuerttemberg,Residential,Steel,4,Yes,1901.0,635000.0
+L01762,Bavaria,Industrial,Timber,8,No,1983.0,5773000.0
+L01763,Rhineland-Palatinate,Commercial,Timber,7,Yes,1987.0,4972000.0
+L01764,Lower Saxony,Residential,Masonry,2,No,1905.0,272000.0
+L01765,Hesse,Residential,Masonry,1,No,1972.0,495000.0
+L01766,Lower Saxony,Commercial,Masonry,10,Yes,2008.0,1414000.0
+L01767,Rhineland-Palatinate,Residential,Masonry,5,No,2006.0,247000.0
+L01768,Hesse,Residential,Timber,1,Yes,2018.0,565000.0
+L01769,Rhineland-Palatinate,Residential,Reinforced concrete,3,No,1980.0,323000.0
+L01770,North Rhine-Westphalia,Industrial,Reinforced concrete,8,Yes,,2689000.0
+L01771,Saxony,Residential,Timber,5,Yes,1981.0,217000.0
+L01772,Saxony,Residential,,3,No,1977.0,323000.0
+L01773,North Rhine-Westphalia,Residential,Timber,5,Yes,1967.0,225000.0
+L01774,Rhineland-Palatinate,Residential,Steel,2,No,2014.0,706000.0
+L01775,Saxony,Residential,Masonry,4,No,2003.0,497000.0
+L01776,Bavaria,Residential,Reinforced concrete,5,Yes,1906.0,760000.0
+L01777,Lower Saxony,Residential,Reinforced concrete,4,Yes,2008.0,189000.0
+L01778,Baden-Wuerttemberg,Industrial,Masonry,2,Yes,1926.0,10313000.0
+L01779,Baden-Wuerttemberg,Residential,Masonry,2,No,1907.0,335000.0
+L01780,Bavaria,Residential,Masonry,5,No,1973.0,317000.0
+L01781,North Rhine-Westphalia,Residential,Steel,2,Yes,1934.0,623000.0
+L01782,Bavaria,Residential,Masonry,2,Yes,1982.0,300000.0
+L01783,Baden-Wuerttemberg,Residential,Masonry,4,Yes,1960.0,478000.0
+L01784,Baden-Wuerttemberg,Residential,Masonry,1,Yes,1988.0,565000.0
+L01785,Baden-Wuerttemberg,Residential,Timber,2,Yes,1984.0,717000.0
+L01786,Saxony,Commercial,,9,No,1940.0,2904000.0
+L01787,Baden-Wuerttemberg,Residential,Masonry,1,Yes,1892.0,310000.0
+L01788,Baden-Wuerttemberg,Commercial,Masonry,10,Yes,1922.0,1170000.0
+L01789,Rhineland-Palatinate,Residential,Masonry,1,Yes,1992.0,367000.0
+L01790,North Rhine-Westphalia,Residential,Reinforced concrete,3,Yes,2020.0,464000.0
+L01791,Saxony,Residential,Masonry,1,No,1965.0,356000.0
+L01792,Lower Saxony,Residential,Masonry,1,Yes,,641000.0
+L01793,Baden-Wuerttemberg,Residential,Masonry,2,Yes,1926.0,698000.0
+L01794,North Rhine-Westphalia,Commercial,Masonry,9,No,1954.0,2106000.0
+L01795,Rhineland-Palatinate,Industrial,,9,Yes,1893.0,2752000.0
+L01796,Saxony,Commercial,Reinforced concrete,4,Yes,1964.0,830000.0
+L01797,North Rhine-Westphalia,Commercial,Masonry,5,Yes,1989.0,598000.0
+L01798,North Rhine-Westphalia,Residential,Reinforced concrete,3,Yes,1976.0,187000.0
+L01799,Hesse,Residential,Reinforced concrete,2,Yes,2011.0,233000.0
+L01800,Baden-Wuerttemberg,Commercial,Masonry,3,No,2023.0,612000.0
+L01801,Saxony,Commercial,Reinforced concrete,10,Yes,2022.0,2630000.0
+L01802,North Rhine-Westphalia,Residential,,5,No,1977.0,271000.0
+L01803,Bavaria,Industrial,Reinforced concrete,12,Yes,2013.0,5870000.0
+L01804,Baden-Wuerttemberg,Industrial,Reinforced concrete,10,Yes,2007.0,2794000.0
+L01805,North Rhine-Westphalia,Residential,Reinforced concrete,5,No,1885.0,304000.0
+L01806,Bavaria,Residential,Masonry,2,Yes,1973.0,639000.0
+L01807,Baden-Wuerttemberg,Residential,Timber,3,Yes,2023.0,196000.0
+L01808,Lower Saxony,,Masonry,5,No,1916.0,346000.0
+L01809,Rhineland-Palatinate,Residential,Masonry,2,Yes,1916.0,608000.0
+L01810,Bavaria,Residential,Timber,3,Yes,1912.0,280000.0
+L01811,Rhineland-Palatinate,Industrial,Masonry,9,No,1921.0,5063000.0
+L01812,Baden-Wuerttemberg,Commercial,Timber,8,Yes,2020.0,2334000.0
+L01813,Baden-Wuerttemberg,Industrial,Masonry,7,No,1957.0,961000.0
+L01814,Saxony,Commercial,Steel,3,Yes,1975.0,1292000.0
+L01815,Saxony,Residential,Masonry,4,No,2012.0,452000.0
+L01816,Hamburg,Commercial,Timber,2,Yes,1910.0,927000.0
+L01817,Baden-Wuerttemberg,Residential,Masonry,3,No,1949.0,632000.0
+L01818,Rhineland-Palatinate,Industrial,Reinforced concrete,5,No,1937.0,2689000.0
+L01819,Lower Saxony,Residential,Reinforced concrete,1,Yes,1913.0,433000.0
+L01820,Bavaria,Residential,Masonry,4,Yes,1995.0,401000.0
+L01821,North Rhine-Westphalia,Commercial,Masonry,12,No,1884.0,2098000.0
+L01822,Baden-Wuerttemberg,Residential,Masonry,4,Yes,1963.0,805000.0
+L01823,Saxony,Residential,Reinforced concrete,2,Yes,1918.0,146000.0
+L01824,Baden-Wuerttemberg,,Masonry,3,No,1918.0,383000.0
+L01825,Saxony,Residential,Masonry,5,Yes,1980.0,569000.0
+L01826,Hamburg,Residential,Reinforced concrete,2,Yes,1994.0,286000.0
+L01827,North Rhine-Westphalia,Residential,Reinforced concrete,5,Yes,1911.0,435000.0
+L01828,Bavaria,Residential,Reinforced concrete,4,Yes,1913.0,326000.0
+L01829,Bavaria,Residential,Masonry,1,No,1955.0,380000.0
+L01830,Rhineland-Palatinate,Residential,Reinforced concrete,4,No,1936.0,412000.0
+L01831,Bavaria,Residential,Reinforced concrete,4,Yes,1917.0,615000.0
+L01832,Saxony,Commercial,Reinforced concrete,4,No,1902.0,2619000.0
+L01833,Saxony,,Reinforced concrete,4,No,1908.0,220000.0
+L01834,Hesse,Residential,Masonry,1,Yes,1927.0,465000.0
+L01835,North Rhine-Westphalia,Residential,Reinforced concrete,5,Yes,1920.0,649000.0
+L01836,Saxony,Residential,Masonry,4,Yes,1995.0,308000.0
+L01837,Bavaria,Residential,Masonry,2,Yes,1930.0,708000.0
+L01838,Hamburg,Residential,Masonry,2,Yes,1987.0,80000.0
+L01839,North Rhine-Westphalia,Residential,,2,Yes,1993.0,675000.0
+L01840,Lower Saxony,Residential,Masonry,3,Yes,2001.0,374000.0
+L01841,Baden-Wuerttemberg,Residential,Masonry,1,Yes,1956.0,338000.0
+L01842,Bavaria,Residential,Masonry,2,No,1897.0,382000.0
+L01843,Saxony,Residential,Reinforced concrete,2,No,2024.0,689000.0
+L01844,Baden-Wuerttemberg,Residential,Masonry,5,Yes,1948.0,327000.0
+L01845,Baden-Wuerttemberg,Commercial,Reinforced concrete,9,No,1924.0,1589000.0
+L01846,Lower Saxony,Commercial,Timber,7,Yes,1906.0,1164000.0
+L01847,Saxony,Residential,Masonry,2,No,1897.0,282000.0
+L01848,Baden-Wuerttemberg,Residential,Masonry,2,Yes,1907.0,327000.0
+L01849,North Rhine-Westphalia,Commercial,Reinforced concrete,10,No,1919.0,1544000.0
+L01850,Hamburg,Residential,Masonry,2,No,1936.0,493000.0
+L01851,Bavaria,Commercial,Reinforced concrete,1,Yes,1983.0,2318000.0
+L01852,Hesse,Residential,Masonry,2,No,1896.0,413000.0
+L01853,North Rhine-Westphalia,Residential,Steel,5,No,1919.0,281000.0
+L01854,Saxony,Residential,Steel,4,No,1894.0,372000.0
+L01855,Saxony,Residential,Masonry,2,Yes,1998.0,334000.0
+L01856,Baden-Wuerttemberg,Residential,Masonry,5,Yes,1960.0,414000.0
+L01857,Hesse,Residential,Reinforced concrete,2,Yes,1884.0,405000.0
+L01858,Lower Saxony,Commercial,Reinforced concrete,2,No,1938.0,2955000.0
+L01859,Bavaria,Residential,Steel,4,Yes,1894.0,345000.0
+L01860,Baden-Wuerttemberg,Residential,Timber,5,Yes,1983.0,486000.0
+L01861,Saxony,Residential,Timber,3,Yes,1888.0,391000.0
+L01862,Saxony,Residential,Masonry,1,Yes,1944.0,533000.0
+L01863,Bavaria,Residential,Reinforced concrete,3,Yes,2008.0,569000.0
+L01864,Hamburg,Residential,Masonry,3,Yes,1944.0,856000.0
+L01865,Rhineland-Palatinate,Industrial,Timber,3,Yes,1976.0,29460000.0
+L01866,Saxony,Commercial,Masonry,1,Yes,1969.0,934000.0
+L01867,Baden-Wuerttemberg,Commercial,Reinforced concrete,5,Yes,1898.0,2580000.0
+L01868,Hesse,Residential,Masonry,4,No,2008.0,215000.0
+L01869,Hamburg,Residential,Timber,4,No,1905.0,391000.0
+L01870,Hesse,Commercial,Reinforced concrete,2,No,1980.0,1263000.0
+L01871,Bavaria,Industrial,Reinforced concrete,7,Yes,1956.0,2548000.0
+L01872,North Rhine-Westphalia,Commercial,Masonry,6,No,2023.0,830000.0
+L01873,Saxony,Residential,Masonry,1,No,,433000.0
+L01874,Baden-Wuerttemberg,Commercial,,10,No,1990.0,4999000.0
+L01875,North Rhine-Westphalia,Residential,Masonry,3,No,1897.0,899000.0
+L01876,Saxony,Residential,Reinforced concrete,5,Yes,1962.0,261000.0
+L01877,Bavaria,Residential,Reinforced concrete,4,No,2004.0,396000.0
+L01878,Baden-Wuerttemberg,Industrial,Masonry,4,Yes,1935.0,2164000.0
+L01879,Bavaria,Residential,Masonry,5,Yes,1928.0,328000.0
+L01880,North Rhine-Westphalia,Commercial,Reinforced concrete,7,No,1924.0,993000.0
+L01881,North Rhine-Westphalia,Residential,Masonry,2,Yes,1983.0,165000.0
+L01882,Hesse,Residential,Masonry,2,No,1924.0,353000.0
+L01883,Hamburg,Residential,Reinforced concrete,1,No,1988.0,547000.0
+L01884,Saxony,Residential,Timber,1,Yes,1903.0,83000.0
+L01885,Baden-Wuerttemberg,Residential,Reinforced concrete,1,Yes,1896.0,166000.0
+L01886,Lower Saxony,Commercial,,10,Yes,1964.0,1747000.0
+L01887,Hesse,Residential,Reinforced concrete,4,No,1890.0,157000.0
+L01888,Rhineland-Palatinate,Residential,Timber,2,Yes,1887.0,282000.0
+L01889,Hesse,Residential,Steel,4,Yes,2011.0,651000.0
+L01890,North Rhine-Westphalia,Commercial,Reinforced concrete,10,No,1945.0,793000.0
+L01891,Hamburg,Commercial,Reinforced concrete,5,Yes,1915.0,3306000.0
+L01892,Bavaria,Residential,Masonry,5,Yes,1901.0,411000.0
+L01893,North Rhine-Westphalia,Commercial,,1,Yes,1954.0,892000.0
+L01894,Baden-Wuerttemberg,Residential,Reinforced concrete,3,No,1901.0,137000.0
+L01895,Bavaria,Commercial,Reinforced concrete,8,No,1978.0,874000.0
+L01896,Lower Saxony,Commercial,Steel,9,No,1897.0,4161000.0
+L01897,Rhineland-Palatinate,Residential,Timber,2,Yes,1898.0,316000.0
+L01898,Rhineland-Palatinate,Residential,Masonry,3,No,,773000.0
+L01899,North Rhine-Westphalia,Commercial,Reinforced concrete,4,Yes,1930.0,1938000.0
+L01900,Hesse,Industrial,,5,No,1909.0,1328000.0
+L01901,Bavaria,Commercial,Masonry,2,Yes,1992.0,1961000.0
+L01902,Bavaria,Commercial,Timber,4,No,2004.0,2067000.0
+L01903,Bavaria,Industrial,Steel,7,No,1922.0,4695000.0
+L01904,Lower Saxony,Residential,Masonry,5,Yes,2008.0,506000.0
+L01905,Lower Saxony,Residential,Masonry,4,Yes,1979.0,343000.0
+L01906,Hesse,Commercial,Steel,12,Yes,1924.0,2307000.0
+L01907,North Rhine-Westphalia,Residential,Masonry,1,Yes,1991.0,392000.0
+L01908,Saxony,Residential,Masonry,1,No,1941.0,607000.0
+L01909,North Rhine-Westphalia,Residential,Masonry,5,Yes,1903.0,246000.0
+L01910,Hesse,Residential,,3,No,1960.0,687000.0
+L01911,Bavaria,Residential,Masonry,2,Yes,1890.0,227000.0
+L01912,Baden-Wuerttemberg,Residential,Reinforced concrete,1,No,1913.0,287000.0
+L01913,Bavaria,Commercial,Masonry,5,Yes,1906.0,565000.0
+L01914,Rhineland-Palatinate,Commercial,Masonry,9,Yes,1958.0,2243000.0
+L01915,Bavaria,Residential,Reinforced concrete,5,Yes,1954.0,419000.0
+L01916,Bavaria,Commercial,Reinforced concrete,12,Yes,2009.0,637000.0
+L01917,Baden-Wuerttemberg,Residential,Masonry,4,No,1964.0,502000.0
+L01918,Baden-Wuerttemberg,Residential,Masonry,4,No,1938.0,675000.0
+L01919,Lower Saxony,Residential,Masonry,1,No,2013.0,362000.0
+L01920,Hesse,Residential,Reinforced concrete,2,No,2014.0,631000.0
+L01921,North Rhine-Westphalia,Commercial,Reinforced concrete,11,Yes,1905.0,1310000.0
+L01922,Hamburg,Residential,Reinforced concrete,3,Yes,1924.0,194000.0
+L01923,North Rhine-Westphalia,Residential,Masonry,2,Yes,1963.0,372000.0
+L01924,North Rhine-Westphalia,Residential,Reinforced concrete,5,No,2022.0,482000.0
+L01925,Lower Saxony,,Masonry,10,No,1942.0,2625000.0
+L01926,Rhineland-Palatinate,Residential,Masonry,5,No,1989.0,409000.0
+L01927,Lower Saxony,Residential,Masonry,4,Yes,1890.0,373000.0
+L01928,Lower Saxony,Residential,Masonry,4,No,2012.0,654000.0
+L01929,Baden-Wuerttemberg,Residential,,1,Yes,1907.0,584000.0
+L01930,Lower Saxony,Residential,Masonry,5,Yes,1885.0,261000.0
+L01931,North Rhine-Westphalia,Residential,Masonry,2,Yes,1896.0,269000.0
+L01932,North Rhine-Westphalia,Residential,Steel,3,Yes,1948.0,507000.0
+L01933,Saxony,Residential,Timber,3,Yes,1994.0,203000.0
+L01934,Bavaria,Residential,Reinforced concrete,4,Yes,1958.0,323000.0
+L01935,Lower Saxony,Residential,Masonry,5,Yes,2007.0,320000.0
+L01936,Bavaria,Residential,Masonry,3,Yes,2008.0,257000.0
+L01937,North Rhine-Westphalia,Residential,Reinforced concrete,1,No,2007.0,830000.0
+L01938,Hamburg,Residential,Masonry,3,No,1996.0,439000.0
+L01939,North Rhine-Westphalia,Commercial,Masonry,8,No,2022.0,468000.0
+L01940,Bavaria,Residential,Masonry,2,No,1967.0,188000.0
+L01941,Bavaria,Residential,,3,No,1886.0,256000.0
+L01942,Rhineland-Palatinate,Residential,Masonry,1,Yes,2008.0,489000.0
+L01943,Saxony,Residential,Timber,5,No,1905.0,316000.0
+L01944,Lower Saxony,Commercial,Masonry,4,Yes,1992.0,598000.0
+L01945,Bavaria,Residential,Reinforced concrete,5,No,1931.0,369000.0
+L01946,Saxony,Commercial,Reinforced concrete,10,Yes,1903.0,3717000.0
+L01947,Rhineland-Palatinate,Residential,Reinforced concrete,2,Yes,1977.0,482000.0
+L01948,Bavaria,Residential,Masonry,1,Yes,1998.0,511000.0
+L01949,Bavaria,Commercial,Masonry,8,Yes,2007.0,2474000.0
+L01950,North Rhine-Westphalia,Commercial,Reinforced concrete,7,Yes,1903.0,2550000.0
+L01951,Bavaria,Residential,Masonry,4,Yes,1983.0,316000.0
+L01952,North Rhine-Westphalia,Industrial,Masonry,8,Yes,1935.0,3227000.0
+L01953,North Rhine-Westphalia,Commercial,Reinforced concrete,7,No,1883.0,1744000.0
+L01954,Lower Saxony,Residential,Steel,3,Yes,1977.0,380000.0
+L01955,Baden-Wuerttemberg,Residential,Reinforced concrete,2,Yes,1941.0,524000.0
+L01956,Bavaria,Residential,Masonry,4,Yes,1984.0,285000.0
+L01957,Hamburg,Residential,Timber,1,Yes,1895.0,284000.0
+L01958,Bavaria,Commercial,Timber,12,Yes,1996.0,530000.0
+L01959,North Rhine-Westphalia,,Reinforced concrete,4,Yes,1983.0,449000.0
+L01960,Bavaria,Commercial,Masonry,11,Yes,1994.0,2459000.0
+L01961,Hesse,,Masonry,1,Yes,1920.0,2670000.0
+L01962,Saxony,Commercial,Reinforced concrete,8,No,2012.0,427000.0
+L01963,Saxony,Residential,Masonry,1,Yes,1917.0,318000.0
+L01964,North Rhine-Westphalia,Residential,Masonry,5,No,1952.0,80000.0
+L01965,Hamburg,Residential,Reinforced concrete,3,Yes,2007.0,302000.0
+L01966,North Rhine-Westphalia,Residential,Reinforced concrete,1,Yes,1978.0,356000.0
+L01967,Hamburg,Residential,Steel,5,Yes,2015.0,542000.0
+L01968,North Rhine-Westphalia,Residential,Masonry,3,No,2020.0,349000.0
+L01969,Rhineland-Palatinate,Residential,Reinforced concrete,2,No,2019.0,433000.0
+L01970,North Rhine-Westphalia,Residential,Reinforced concrete,5,Yes,1927.0,346000.0
+L01971,Bavaria,Commercial,,3,No,1925.0,2752000.0
+L01972,Bavaria,Residential,Reinforced concrete,4,Yes,1915.0,386000.0
+L01973,Rhineland-Palatinate,Residential,Reinforced concrete,2,Yes,2000.0,229000.0
+L01974,Bavaria,Commercial,Steel,1,Yes,,344000.0
+L01975,Rhineland-Palatinate,Industrial,Masonry,5,Yes,2002.0,2661000.0
+L01976,Saxony,Industrial,Masonry,5,Yes,1983.0,3788000.0
+L01977,Rhineland-Palatinate,Industrial,Masonry,7,Yes,1990.0,4360000.0
+L01978,Lower Saxony,Commercial,Masonry,1,No,1907.0,1375000.0
+L01979,Rhineland-Palatinate,Commercial,Reinforced concrete,2,Yes,1893.0,2500000.0
+L01980,Baden-Wuerttemberg,Residential,Masonry,2,Yes,1989.0,537000.0
+L01981,Bavaria,Industrial,Reinforced concrete,1,No,1982.0,3491000.0
+L01982,North Rhine-Westphalia,Residential,Reinforced concrete,4,Yes,1937.0,572000.0
+L01983,Hesse,Residential,Masonry,4,Yes,2016.0,341000.0
+L01984,North Rhine-Westphalia,Industrial,Reinforced concrete,2,Yes,2020.0,5738000.0
+L01985,Lower Saxony,Industrial,Masonry,1,Yes,1885.0,4608000.0
+L01986,Baden-Wuerttemberg,Residential,Masonry,4,Yes,1945.0,539000.0
+L01987,Baden-Wuerttemberg,Industrial,Masonry,9,Yes,1905.0,2671000.0
+L01988,Saxony,Residential,Timber,3,No,1888.0,401000.0
+L01989,Hesse,Residential,Reinforced concrete,5,Yes,2017.0,273000.0
+L01990,North Rhine-Westphalia,Residential,Masonry,3,Yes,1912.0,399000.0
+L01991,North Rhine-Westphalia,Commercial,Masonry,5,Yes,,2726000.0
+L01992,Hamburg,Residential,Masonry,2,No,1983.0,246000.0
+L01993,Baden-Wuerttemberg,Residential,,1,No,1891.0,644000.0
+L01994,Baden-Wuerttemberg,Residential,Reinforced concrete,3,No,1913.0,237000.0
+L01995,North Rhine-Westphalia,Residential,Masonry,1,Yes,2013.0,412000.0
+L01996,Baden-Wuerttemberg,Commercial,Reinforced concrete,1,Yes,1927.0,3057000.0
+L01997,North Rhine-Westphalia,Residential,Masonry,4,Yes,1946.0,572000.0
+L01998,Baden-Wuerttemberg,Residential,Reinforced concrete,4,Yes,1909.0,480000.0
+L01999,Hamburg,Residential,Masonry,4,Yes,1963.0,650000.0
+L02000,Bavaria,Commercial,Masonry,12,No,2001.0,2003000.0
+L00675,Saxony,Residential,Masonry,5,No,1975.0,251000.0
+L01700,Baden-Wuerttemberg,Commercial,Steel,6,No,1922.0,2027000.0
+L01283,Baden-Wuerttemberg,Commercial,Masonry,3,No,1934.0,1644000.0
+L01316,Baden-Wuerttemberg,Commercial,Timber,3,No,1885.0,5545000.0
+L01211,Saxony,Industrial,Reinforced concrete,1,Yes,,2624000.0
+L01637,Bavaria,Commercial,Masonry,4,Yes,1959.0,872000.0
+L00614,Hesse,Commercial,Masonry,11,No,,1420000.0
+L00448,Hamburg,Residential,Masonry,2,Yes,2024.0,461000.0
