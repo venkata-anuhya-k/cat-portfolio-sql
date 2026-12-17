@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Catastrophe portfolio analysis in SQL (synthetic data)"
+version: 1.0.0
+date-released: 2026-12-17
+authors:
+  - family-names: Kavalakuntla
+    given-names: Venkata Anuhya
+    orcid: "https://orcid.org/0009-0007-1109-9041"
+abstract: >-
+  SQL queries on a synthetic property portfolio and event loss table covering
+  data-quality checks, average annual loss (AAL), the effect of basements on
+  flood loss, an excess-of-loss layer and a model-version comparison. All data
+  are synthetic and generated with make_data.py.
+keywords:
+  - SQL
+  - catastrophe modelling
+  - average annual loss
+  - exposure data quality
+  - reinsurance
+  - synthetic data
+license: MIT
+repository-code: "https://github.com/venkata-anuhya-k/cat-portfolio-sql"
